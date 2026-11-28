@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "siteKey": "1dpmc",
-  "generatedAt": "2026-11-27T23:10:18.023Z",
+  "generatedAt": "2026-11-28T23:10:04.305Z",
   "actionItems": [
     {
       "id": "1dpmc:5000828",
@@ -16,18 +16,18 @@
       "actionItemUrl": "https://1dpmc.chessteamdata.com/action-items?matchId=5000828",
       "warnings": {
         "minNotMet": false,
-        "needPlayers": -24,
+        "needPlayers": -25,
         "playerDeficit": false,
-        "playerDeficitCount": -12,
+        "playerDeficitCount": -7,
         "playerDeficitThreshold": 3,
-        "surgeRecruitment": false,
-        "opponentPlayersAdded24h": 0,
-        "matchStartsInDays": 2,
+        "surgeRecruitment": true,
+        "opponentPlayersAdded24h": 6,
+        "matchStartsInDays": 1,
         "activeBoardCount": 20,
         "ratingDisadvantage": true,
-        "avgDiff": 39,
-        "mismatchedBoardCount": 4,
-        "mismatchedBoards": "2-4, 7",
+        "avgDiff": -10,
+        "mismatchedBoardCount": 8,
+        "mismatchedBoards": "2-9",
         "recruitmentSuggestions": [],
         "showRecruitmentRecommendations": true,
         "hasTrappedHighRiskTimeout": false,
@@ -35,10 +35,10 @@
         "playersWithHighTimeout": 0,
         "hasTimeoutWarning": false,
         "status": {
-          "level": "advisory",
-          "label": "ADVISORY: Match Monitoring",
+          "level": "urgent",
+          "label": "URGENT: Action Required",
           "reasons": [
-            "4 boards need monitoring"
+            "Surge compounds a roster or rating deficit"
           ]
         }
       }
@@ -62,10 +62,10 @@
         "playerDeficitThreshold": 3,
         "surgeRecruitment": false,
         "opponentPlayersAdded24h": 0,
-        "matchStartsInDays": 7,
+        "matchStartsInDays": 6,
         "activeBoardCount": 8,
         "ratingDisadvantage": true,
-        "avgDiff": 403,
+        "avgDiff": 401,
         "mismatchedBoardCount": 1,
         "mismatchedBoards": "1",
         "recruitmentSuggestions": [],
@@ -102,7 +102,7 @@
         "playerDeficitThreshold": 3,
         "surgeRecruitment": false,
         "opponentPlayersAdded24h": 0,
-        "matchStartsInDays": 9,
+        "matchStartsInDays": 8,
         "activeBoardCount": 11,
         "ratingDisadvantage": true,
         "avgDiff": -38,
@@ -136,18 +136,18 @@
       "actionItemUrl": "https://1dpmc.chessteamdata.com/action-items?matchId=5006368",
       "warnings": {
         "minNotMet": true,
-        "needPlayers": 21,
+        "needPlayers": 18,
         "playerDeficit": false,
-        "playerDeficitCount": 0,
+        "playerDeficitCount": -2,
         "playerDeficitThreshold": 3,
         "surgeRecruitment": false,
-        "opponentPlayersAdded24h": 4,
-        "matchStartsInDays": 14,
-        "activeBoardCount": 4,
+        "opponentPlayersAdded24h": 1,
+        "matchStartsInDays": 13,
+        "activeBoardCount": 5,
         "ratingDisadvantage": true,
-        "avgDiff": -73,
-        "mismatchedBoardCount": 2,
-        "mismatchedBoards": "1-2",
+        "avgDiff": 24,
+        "mismatchedBoardCount": 1,
+        "mismatchedBoards": "1",
         "recruitmentSuggestions": [],
         "showRecruitmentRecommendations": true,
         "hasTrappedHighRiskTimeout": false,
@@ -159,6 +159,46 @@
           "label": "URGENT: Action Required",
           "reasons": [
             "Minimum roster unmet"
+          ]
+        }
+      }
+    },
+    {
+      "id": "1dpmc:5006440",
+      "siteKey": "1dpmc",
+      "matchId": "5006440",
+      "matchName": "TCMAC GAIUS IULIUS CAESAR R1 Vedic Warriors vs 1 day per move club",
+      "leagueName": "TCMAC",
+      "subLeagueName": "GAIUS IULIUS CAESAR [unassigned https://api.chess.com/pub/match/5006440]",
+      "startTime": 1796986800,
+      "endTime": null,
+      "matchWebUrl": "https://www.chess.com/club/matches/5006440",
+      "actionItemUrl": "https://1dpmc.chessteamdata.com/action-items?matchId=5006440",
+      "warnings": {
+        "minNotMet": false,
+        "needPlayers": -29,
+        "playerDeficit": false,
+        "playerDeficitCount": -33,
+        "playerDeficitThreshold": 3,
+        "surgeRecruitment": false,
+        "opponentPlayersAdded24h": 1,
+        "matchStartsInDays": 13,
+        "activeBoardCount": 6,
+        "ratingDisadvantage": true,
+        "avgDiff": 241,
+        "mismatchedBoardCount": 1,
+        "mismatchedBoards": "1",
+        "recruitmentSuggestions": [],
+        "showRecruitmentRecommendations": true,
+        "hasTrappedHighRiskTimeout": false,
+        "hasSafeHighRiskTimeoutRemoval": false,
+        "playersWithHighTimeout": 0,
+        "hasTimeoutWarning": false,
+        "status": {
+          "level": "advisory",
+          "label": "ADVISORY: Match Monitoring",
+          "reasons": [
+            "1 board need monitoring"
           ]
         }
       }
@@ -176,16 +216,16 @@
       "actionItemUrl": "https://1dpmc.chessteamdata.com/action-items?matchId=5006262",
       "warnings": {
         "minNotMet": true,
-        "needPlayers": 25,
+        "needPlayers": 23,
         "playerDeficit": false,
-        "playerDeficitCount": -5,
+        "playerDeficitCount": -6,
         "playerDeficitThreshold": 3,
         "surgeRecruitment": false,
-        "opponentPlayersAdded24h": 10,
-        "matchStartsInDays": 14,
-        "activeBoardCount": 10,
+        "opponentPlayersAdded24h": 1,
+        "matchStartsInDays": 13,
+        "activeBoardCount": 11,
         "ratingDisadvantage": false,
-        "avgDiff": 195,
+        "avgDiff": 155,
         "mismatchedBoardCount": 0,
         "mismatchedBoards": "none",
         "recruitmentSuggestions": [],
@@ -199,6 +239,47 @@
           "label": "URGENT: Action Required",
           "reasons": [
             "Minimum roster unmet"
+          ]
+        }
+      }
+    },
+    {
+      "id": "1dpmc:5006132",
+      "siteKey": "1dpmc",
+      "matchId": "5006132",
+      "matchName": "1WL 2027 960 U1400 6+ R3: 1 day per move club vs Team México",
+      "leagueName": "1WL",
+      "subLeagueName": "Chess960 2027 U1400 6+",
+      "startTime": 1797148800,
+      "endTime": null,
+      "matchWebUrl": "https://www.chess.com/club/matches/5006132",
+      "actionItemUrl": "https://1dpmc.chessteamdata.com/action-items?matchId=5006132",
+      "warnings": {
+        "minNotMet": false,
+        "needPlayers": -1,
+        "playerDeficit": false,
+        "playerDeficitCount": 2,
+        "playerDeficitThreshold": 3,
+        "surgeRecruitment": false,
+        "opponentPlayersAdded24h": 4,
+        "matchStartsInDays": 15,
+        "activeBoardCount": 7,
+        "ratingDisadvantage": true,
+        "avgDiff": -162,
+        "mismatchedBoardCount": 5,
+        "mismatchedBoards": "3-7",
+        "recruitmentSuggestions": [],
+        "showRecruitmentRecommendations": true,
+        "hasTrappedHighRiskTimeout": false,
+        "hasSafeHighRiskTimeoutRemoval": false,
+        "playersWithHighTimeout": 0,
+        "hasTimeoutWarning": false,
+        "status": {
+          "level": "urgent",
+          "label": "URGENT: Action Required",
+          "reasons": [
+            "Player-count and rating deficit",
+            "More than half of boards mismatched"
           ]
         }
       }

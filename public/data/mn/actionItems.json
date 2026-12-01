@@ -1,6 +1,47 @@
 {
   "schemaVersion": 1,
   "siteKey": "mn",
-  "generatedAt": "2026-11-30T23:12:07.076Z",
-  "actionItems": []
+  "generatedAt": "2026-12-01T23:14:21.730Z",
+  "actionItems": [
+    {
+      "id": "mn:5007572",
+      "siteKey": "mn",
+      "matchId": "5007572",
+      "matchName": "USTCL 2027 R6: Team New York vs Team Minnesota",
+      "leagueName": "USTCL",
+      "subLeagueName": "2027",
+      "startTime": 1797303600,
+      "endTime": null,
+      "matchWebUrl": "https://www.chess.com/club/matches/5007572",
+      "actionItemUrl": "https://mn.chessteamdata.com/action-items?matchId=5007572",
+      "warnings": {
+        "minNotMet": false,
+        "needPlayers": -16,
+        "playerDeficit": false,
+        "playerDeficitCount": -5,
+        "playerDeficitThreshold": 3,
+        "surgeRecruitment": false,
+        "opponentPlayersAdded24h": 26,
+        "matchStartsInDays": 14,
+        "activeBoardCount": 26,
+        "ratingDisadvantage": true,
+        "avgDiff": -71,
+        "mismatchedBoardCount": 19,
+        "mismatchedBoards": "1-2, 4-15, 17-18, 20-22",
+        "recruitmentSuggestions": [],
+        "showRecruitmentRecommendations": true,
+        "hasTrappedHighRiskTimeout": false,
+        "hasSafeHighRiskTimeoutRemoval": false,
+        "playersWithHighTimeout": 0,
+        "hasTimeoutWarning": false,
+        "status": {
+          "level": "urgent",
+          "label": "URGENT: Action Required",
+          "reasons": [
+            "More than half of boards mismatched"
+          ]
+        }
+      }
+    }
+  ]
 }

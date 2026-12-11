@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "siteKey": "teamusa",
-  "generatedAt": "2026-12-10T11:11:09.801Z",
+  "generatedAt": "2026-12-11T11:59:57.198Z",
   "actionItems": [
     {
       "id": "teamusa:5008110",
@@ -16,18 +16,18 @@
       "actionItemUrl": "https://teamusa.chessteamdata.com/action-items?matchId=5008110",
       "warnings": {
         "minNotMet": false,
-        "needPlayers": -267,
+        "needPlayers": -270,
         "playerDeficit": false,
-        "playerDeficitCount": -127,
+        "playerDeficitCount": -128,
         "playerDeficitThreshold": 3,
-        "surgeRecruitment": true,
-        "opponentPlayersAdded24h": 4,
-        "matchStartsInDays": 5,
-        "activeBoardCount": 156,
+        "surgeRecruitment": false,
+        "opponentPlayersAdded24h": 2,
+        "matchStartsInDays": 4,
+        "activeBoardCount": 158,
         "ratingDisadvantage": true,
-        "avgDiff": 52,
-        "mismatchedBoardCount": 44,
-        "mismatchedBoards": "1-4, 9-13, 32-65, 67",
+        "avgDiff": 56,
+        "mismatchedBoardCount": 40,
+        "mismatchedBoards": "2-4, 9-13, 34-63, 66, 68",
         "recruitmentSuggestions": [],
         "showRecruitmentRecommendations": true,
         "hasTrappedHighRiskTimeout": false,
@@ -35,10 +35,11 @@
         "playersWithHighTimeout": 3,
         "hasTimeoutWarning": true,
         "status": {
-          "level": "urgent",
-          "label": "URGENT: Action Required",
+          "level": "advisory",
+          "label": "ADVISORY: Match Monitoring",
           "reasons": [
-            "Surge compounds a roster or rating deficit"
+            "40 boards need monitoring",
+            "High-risk player can be removed safely"
           ]
         }
       }

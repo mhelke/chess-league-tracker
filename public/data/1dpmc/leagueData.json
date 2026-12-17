@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T10:08:00Z",
+  "lastUpdated": "2026-12-17T03:06:43Z",
   "clubId": "1-day-per-move-club",
   "leagues": {
     "1WL": {
@@ -35712,7 +35712,7 @@
               ],
               "matchResult": {
                 "ourScore": 5.5,
-                "opponentScore": 10.5,
+                "opponentScore": 11.5,
                 "result": "unknown"
               },
               "playerStats": {
@@ -35741,10 +35741,10 @@
                   "losses": 1
                 },
                 "leeghisung": {
-                  "games": 1,
+                  "games": 2,
                   "wins": 0,
                   "draws": 0,
-                  "losses": 1
+                  "losses": 2
                 },
                 "ninburg": {
                   "games": 1,
@@ -36421,14 +36421,6 @@
               "points": 0.0
             },
             {
-              "username": "leeghisung",
-              "games": 1,
-              "wins": 0,
-              "draws": 0,
-              "losses": 1,
-              "points": 0.0
-            },
-            {
               "username": "badlandrew646",
               "games": 2,
               "wins": 0,
@@ -36446,6 +36438,14 @@
             },
             {
               "username": "bacania_25",
+              "games": 2,
+              "wins": 0,
+              "draws": 0,
+              "losses": 2,
+              "points": 0.0
+            },
+            {
+              "username": "leeghisung",
               "games": 2,
               "wins": 0,
               "draws": 0,
@@ -38083,7 +38083,7 @@
         "2027 1400-1600 Winter Masters": {
           "rounds": [
             {
-              "round": "NA",
+              "round": "M1",
               "status": "open",
               "matchId": "https://api.chess.com/pub/match/5013360",
               "matchUrl": "https://api.chess.com/pub/match/5013360",
@@ -38182,6 +38182,167 @@
                       {
                         "username": "zeldawaya",
                         "rating": 1595
+                      }
+                    ],
+                    "removed": []
+                  }
+                }
+              ]
+            },
+            {
+              "round": "M2",
+              "status": "open",
+              "matchId": "https://api.chess.com/pub/match/5013678",
+              "matchUrl": "https://api.chess.com/pub/match/5013678",
+              "matchWebUrl": "https://www.chess.com/club/matches/5013678",
+              "name": "1WL 2027 1400-1600 Winter Masters: Chess School Ukraine vs 1 day per move club",
+              "startTime": 1798963200,
+              "endTime": null,
+              "boards": 3,
+              "apiMetadata": {
+                "maxRating": 1600,
+                "minRating": 1400,
+                "rules": "chess",
+                "timeControl": "1/172800",
+                "boards": 3
+              },
+              "teams": [
+                {
+                  "name": "Chess School Ukraine",
+                  "clubId": "chess-school-ukraine"
+                },
+                {
+                  "name": "1 day per move club",
+                  "clubId": "1-day-per-move-club"
+                }
+              ],
+              "matchResult": {
+                "ourScore": 0,
+                "opponentScore": 0,
+                "result": "unknown"
+              },
+              "playerStats": {},
+              "opponentClubId": "chess-school-ukraine",
+              "minTeamPlayers": 4,
+              "registrationData": {
+                "type": "roster",
+                "ourRoster": [
+                  {
+                    "username": "germandlf77",
+                    "rating": 1600,
+                    "timeoutPercent": 0
+                  },
+                  {
+                    "username": "joeh1957",
+                    "rating": 1592,
+                    "timeoutPercent": 0
+                  },
+                  {
+                    "username": "ninburg",
+                    "rating": 1591,
+                    "timeoutPercent": 0
+                  },
+                  {
+                    "username": "persepolis46",
+                    "rating": 1540,
+                    "timeoutPercent": 9
+                  },
+                  {
+                    "username": "elpadrinoaa",
+                    "rating": 1525,
+                    "timeoutPercent": 0
+                  },
+                  {
+                    "username": "leon1956",
+                    "rating": 1503,
+                    "timeoutPercent": 0
+                  },
+                  {
+                    "username": "keaysie",
+                    "rating": 1432,
+                    "timeoutPercent": 36
+                  },
+                  {
+                    "username": "arni2808h",
+                    "rating": 1422,
+                    "timeoutPercent": 0
+                  }
+                ],
+                "oppRoster": [
+                  {
+                    "username": "holosenin",
+                    "rating": 1538,
+                    "timeoutPercent": 0
+                  },
+                  {
+                    "username": "kolanimir",
+                    "rating": 1434,
+                    "timeoutPercent": 8
+                  },
+                  {
+                    "username": "ivan_titan",
+                    "rating": 1423,
+                    "timeoutPercent": 7
+                  }
+                ]
+              },
+              "registeredPlayers": {
+                "our": 8,
+                "opponent": 3
+              },
+              "registrationHistory": [
+                {
+                  "ts": "2026-12-17T03:05:21Z",
+                  "our": {
+                    "added": [
+                      {
+                        "username": "arni2808h",
+                        "rating": 1422
+                      },
+                      {
+                        "username": "elpadrinoaa",
+                        "rating": 1525
+                      },
+                      {
+                        "username": "germandlf77",
+                        "rating": 1600
+                      },
+                      {
+                        "username": "joeh1957",
+                        "rating": 1592
+                      },
+                      {
+                        "username": "keaysie",
+                        "rating": 1432
+                      },
+                      {
+                        "username": "leon1956",
+                        "rating": 1503
+                      },
+                      {
+                        "username": "ninburg",
+                        "rating": 1591
+                      },
+                      {
+                        "username": "persepolis46",
+                        "rating": 1540
+                      }
+                    ],
+                    "removed": []
+                  },
+                  "opp": {
+                    "added": [
+                      {
+                        "username": "holosenin",
+                        "rating": 1538
+                      },
+                      {
+                        "username": "ivan_titan",
+                        "rating": 1423
+                      },
+                      {
+                        "username": "kolanimir",
+                        "rating": 1434
                       }
                     ],
                     "removed": []
@@ -38446,13 +38607,13 @@
               "name": "1WL 2027 1600+ Winter Masters: 1 day per move club vs Hispano Chess Club",
               "startTime": 1798358400,
               "endTime": null,
-              "boards": 1,
+              "boards": 3,
               "apiMetadata": {
                 "maxRating": null,
                 "minRating": 1600,
                 "rules": "chess",
                 "timeControl": "1/172800",
-                "boards": 1
+                "boards": 3
               },
               "teams": [
                 {
@@ -38477,12 +38638,12 @@
                 "ourRoster": [
                   {
                     "username": "chess_sixty_four",
-                    "rating": 1905,
+                    "rating": 1897,
                     "timeoutPercent": 0
                   },
                   {
                     "username": "kyljys",
-                    "rating": 1669,
+                    "rating": 1666,
                     "timeoutPercent": 0
                   },
                   {
@@ -38496,12 +38657,22 @@
                     "username": "g-m_a",
                     "rating": 1894,
                     "timeoutPercent": 0
+                  },
+                  {
+                    "username": "emontero72",
+                    "rating": 1613,
+                    "timeoutPercent": 0
+                  },
+                  {
+                    "username": "mega1020",
+                    "rating": 1609,
+                    "timeoutPercent": 0
                   }
                 ]
               },
               "registeredPlayers": {
                 "our": 3,
-                "opponent": 1
+                "opponent": 3
               },
               "registrationHistory": [
                 {
@@ -38576,6 +38747,26 @@
                   },
                   "opp": {
                     "added": [],
+                    "removed": []
+                  }
+                },
+                {
+                  "ts": "2026-12-17T03:05:21Z",
+                  "our": {
+                    "added": [],
+                    "removed": []
+                  },
+                  "opp": {
+                    "added": [
+                      {
+                        "username": "emontero72",
+                        "rating": 1613
+                      },
+                      {
+                        "username": "mega1020",
+                        "rating": 1609
+                      }
+                    ],
                     "removed": []
                   }
                 }
@@ -41082,12 +41273,12 @@
                 "ourRoster": [
                   {
                     "username": "lemmydothis",
-                    "rating": 1112,
+                    "rating": 1122,
                     "timeoutPercent": 0
                   },
                   {
                     "username": "nihil92",
-                    "rating": 1103,
+                    "rating": 1105,
                     "timeoutPercent": 0
                   },
                   {
@@ -41097,7 +41288,7 @@
                   },
                   {
                     "username": "alangoode108",
-                    "rating": 929,
+                    "rating": 917,
                     "timeoutPercent": 4
                   },
                   {
@@ -41109,13 +41300,13 @@
                 "oppRoster": [
                   {
                     "username": "bensedik_bachir",
-                    "rating": 1187,
+                    "rating": 1191,
                     "timeoutPercent": 0
                   },
                   {
                     "username": "aleksandr_morozov",
                     "rating": 933,
-                    "timeoutPercent": 20
+                    "timeoutPercent": 21
                   }
                 ]
               },
@@ -41223,13 +41414,13 @@
           "rounds": [
             {
               "round": "R1",
-              "status": "in_progress",
+              "status": "finished",
               "matchId": "https://api.chess.com/pub/match/2018078",
               "matchUrl": "https://api.chess.com/pub/match/2018078",
               "matchWebUrl": "https://www.chess.com/club/matches/2018078",
               "name": "1WL 2027 U1200 3+ G2 R1: 1 day per move club vs Marshall Islands Chess",
               "startTime": 1794729911,
-              "endTime": null,
+              "endTime": 1797472864,
               "boards": 3,
               "apiMetadata": {
                 "maxRating": 1200,
@@ -41249,9 +41440,9 @@
                 }
               ],
               "matchResult": {
-                "ourScore": 2.5,
+                "ourScore": 3.5,
                 "opponentScore": 2.5,
-                "result": "unknown"
+                "result": "win"
               },
               "playerStats": {
                 "kikifov": {
@@ -41267,125 +41458,14 @@
                   "losses": 2
                 },
                 "teck611": {
-                  "games": 1,
-                  "wins": 0,
+                  "games": 2,
+                  "wins": 1,
                   "draws": 1,
                   "losses": 0
                 }
               },
               "opponentClubId": "marshall-islands-chess",
-              "minTeamPlayers": 3,
-              "registrationHistory": [
-                {
-                  "ts": "2026-10-29T23:10:07Z",
-                  "our": {
-                    "added": [
-                      {
-                        "username": "alangoode108",
-                        "rating": 964
-                      },
-                      {
-                        "username": "albaney",
-                        "rating": 1106
-                      },
-                      {
-                        "username": "calq78",
-                        "rating": 860
-                      },
-                      {
-                        "username": "cssandrea",
-                        "rating": 1020
-                      },
-                      {
-                        "username": "kikifov",
-                        "rating": 1129
-                      },
-                      {
-                        "username": "langtrys",
-                        "rating": 902
-                      },
-                      {
-                        "username": "marcel795",
-                        "rating": 861
-                      },
-                      {
-                        "username": "nooksack",
-                        "rating": 968
-                      },
-                      {
-                        "username": "sam2384",
-                        "rating": 1193
-                      },
-                      {
-                        "username": "teck611",
-                        "rating": 1122
-                      },
-                      {
-                        "username": "youngboyyb",
-                        "rating": 1032
-                      }
-                    ],
-                    "removed": []
-                  },
-                  "opp": {
-                    "added": [
-                      {
-                        "username": "adamhorsley",
-                        "rating": 875
-                      }
-                    ],
-                    "removed": []
-                  }
-                },
-                {
-                  "ts": "2026-11-02T23:08:43Z",
-                  "our": {
-                    "added": [
-                      {
-                        "username": "mikasa171",
-                        "rating": 944
-                      }
-                    ],
-                    "removed": []
-                  },
-                  "opp": {
-                    "added": [],
-                    "removed": []
-                  }
-                },
-                {
-                  "ts": "2026-11-07T23:07:35Z",
-                  "our": {
-                    "added": [],
-                    "removed": []
-                  },
-                  "opp": {
-                    "added": [
-                      {
-                        "username": "skulkdog",
-                        "rating": 991
-                      }
-                    ],
-                    "removed": []
-                  }
-                },
-                {
-                  "ts": "2026-11-08T23:08:01Z",
-                  "our": {
-                    "added": [],
-                    "removed": []
-                  },
-                  "opp": {
-                    "added": [
-                      {
-                        "username": "thefirstdancinturtle",
-                        "rating": 1023
-                      }
-                    ],
-                    "removed": []
-                  }
-                }
-              ]
+              "minTeamPlayers": 3
             }
           ],
           "leaderboard": [
@@ -41399,11 +41479,11 @@
             },
             {
               "username": "teck611",
-              "games": 1,
-              "wins": 0,
+              "games": 2,
+              "wins": 1,
               "draws": 1,
               "losses": 0,
-              "points": 0.5
+              "points": 1.5
             },
             {
               "username": "sam2384",
@@ -41415,7 +41495,7 @@
             }
           ],
           "record": {
-            "wins": 0,
+            "wins": 1,
             "losses": 0,
             "draws": 0
           },
@@ -42546,7 +42626,7 @@
               ],
               "matchResult": {
                 "ourScore": 7,
-                "opponentScore": 7,
+                "opponentScore": 8,
                 "result": "unknown"
               },
               "playerStats": {
@@ -42587,10 +42667,10 @@
                   "losses": 0
                 },
                 "malvolio62": {
-                  "games": 1,
+                  "games": 2,
                   "wins": 0,
                   "draws": 0,
-                  "losses": 1
+                  "losses": 2
                 },
                 "mikesexton21": {
                   "games": 2,
@@ -42972,15 +43052,15 @@
               "points": 0.0
             },
             {
-              "username": "malvolio62",
-              "games": 1,
+              "username": "capa-from-earth",
+              "games": 2,
               "wins": 0,
               "draws": 0,
-              "losses": 1,
+              "losses": 2,
               "points": 0.0
             },
             {
-              "username": "capa-from-earth",
+              "username": "malvolio62",
               "games": 2,
               "wins": 0,
               "draws": 0,
@@ -49563,7 +49643,7 @@
               ],
               "matchResult": {
                 "ourScore": 1.5,
-                "opponentScore": 6.5,
+                "opponentScore": 7.5,
                 "result": "unknown"
               },
               "playerStats": {
@@ -49580,6 +49660,12 @@
                   "losses": 2
                 },
                 "iscanderabdullah": {
+                  "games": 1,
+                  "wins": 0,
+                  "draws": 0,
+                  "losses": 1
+                },
+                "jalanopi": {
                   "games": 1,
                   "wins": 0,
                   "draws": 0,
@@ -50229,6 +50315,14 @@
             },
             {
               "username": "iscanderabdullah",
+              "games": 1,
+              "wins": 0,
+              "draws": 0,
+              "losses": 1,
+              "points": 0.0
+            },
+            {
+              "username": "jalanopi",
               "games": 1,
               "wins": 0,
               "draws": 0,
@@ -54559,13 +54653,19 @@
               ],
               "matchResult": {
                 "ourScore": 4,
-                "opponentScore": 2,
+                "opponentScore": 3,
                 "result": "unknown"
               },
               "playerStats": {
                 "leonidl2020": {
                   "games": 2,
                   "wins": 1,
+                  "draws": 0,
+                  "losses": 1
+                },
+                "mowla": {
+                  "games": 1,
+                  "wins": 0,
                   "draws": 0,
                   "losses": 1
                 },
@@ -54883,7 +54983,7 @@
                 }
               ],
               "matchResult": {
-                "ourScore": 5.5,
+                "ourScore": 6.5,
                 "opponentScore": 1.5,
                 "result": "unknown"
               },
@@ -54895,6 +54995,12 @@
                   "losses": 1
                 },
                 "mowla": {
+                  "games": 1,
+                  "wins": 1,
+                  "draws": 0,
+                  "losses": 0
+                },
+                "persepolis46": {
                   "games": 1,
                   "wins": 1,
                   "draws": 0,
@@ -55376,11 +55482,11 @@
           "leaderboard": [
             {
               "username": "persepolis46",
-              "games": 7,
-              "wins": 6,
+              "games": 8,
+              "wins": 7,
               "draws": 0,
               "losses": 1,
-              "points": 6.0
+              "points": 7.0
             },
             {
               "username": "zarion11",
@@ -55423,14 +55529,6 @@
               "points": 1.5
             },
             {
-              "username": "mowla",
-              "games": 1,
-              "wins": 1,
-              "draws": 0,
-              "losses": 0,
-              "points": 1.0
-            },
-            {
               "username": "jalanopi",
               "games": 2,
               "wins": 1,
@@ -55448,6 +55546,14 @@
             },
             {
               "username": "leonidl2020",
+              "games": 2,
+              "wins": 1,
+              "draws": 0,
+              "losses": 1,
+              "points": 1.0
+            },
+            {
+              "username": "mowla",
               "games": 2,
               "wins": 1,
               "draws": 0,
@@ -62671,7 +62777,7 @@
                 }
               ],
               "matchResult": {
-                "ourScore": 2,
+                "ourScore": 3,
                 "opponentScore": 0,
                 "result": "unknown"
               },
@@ -62679,6 +62785,12 @@
                 "ninburg": {
                   "games": 2,
                   "wins": 2,
+                  "draws": 0,
+                  "losses": 0
+                },
+                "russdomingo": {
+                  "games": 1,
+                  "wins": 1,
                   "draws": 0,
                   "losses": 0
                 }
@@ -62853,6 +62965,14 @@
               "draws": 0,
               "losses": 0,
               "points": 2.0
+            },
+            {
+              "username": "russdomingo",
+              "games": 1,
+              "wins": 1,
+              "draws": 0,
+              "losses": 0,
+              "points": 1.0
             }
           ],
           "record": {
@@ -63353,14 +63473,20 @@
                 }
               ],
               "matchResult": {
-                "ourScore": 0,
-                "opponentScore": 1,
+                "ourScore": 1,
+                "opponentScore": 2,
                 "result": "unknown"
               },
               "playerStats": {
-                "marcel795": {
+                "lemmydothis": {
                   "games": 1,
                   "wins": 0,
+                  "draws": 0,
+                  "losses": 1
+                },
+                "marcel795": {
+                  "games": 2,
+                  "wins": 1,
                   "draws": 0,
                   "losses": 1
                 }
@@ -63503,6 +63629,14 @@
           "leaderboard": [
             {
               "username": "marcel795",
+              "games": 2,
+              "wins": 1,
+              "draws": 0,
+              "losses": 1,
+              "points": 1.0
+            },
+            {
+              "username": "lemmydothis",
               "games": 1,
               "wins": 0,
               "draws": 0,
@@ -64934,12 +65068,12 @@
                   },
                   {
                     "username": "vystress",
-                    "rating": 1584,
+                    "rating": 1609,
                     "timeoutPercent": 0
                   },
                   {
                     "username": "persepolis46",
-                    "rating": 1556,
+                    "rating": 1561,
                     "timeoutPercent": 2
                   },
                   {
@@ -64971,7 +65105,7 @@
                 "oppRoster": [
                   {
                     "username": "gabit1981",
-                    "rating": 1662,
+                    "rating": 1675,
                     "timeoutPercent": 0
                   },
                   {
@@ -66010,7 +66144,7 @@
               ],
               "matchResult": {
                 "ourScore": 17,
-                "opponentScore": 19,
+                "opponentScore": 20,
                 "result": "unknown"
               },
               "playerStats": {
@@ -66082,10 +66216,10 @@
                   "losses": 2
                 },
                 "kyljys": {
-                  "games": 1,
+                  "games": 2,
                   "wins": 0,
                   "draws": 0,
-                  "losses": 1
+                  "losses": 2
                 },
                 "lampshadow": {
                   "games": 1,
@@ -66874,14 +67008,6 @@
               "points": 0.0
             },
             {
-              "username": "kyljys",
-              "games": 1,
-              "wins": 0,
-              "draws": 0,
-              "losses": 1,
-              "points": 0.0
-            },
-            {
               "username": "84sagar",
               "games": 2,
               "wins": 0,
@@ -66899,6 +67025,14 @@
             },
             {
               "username": "kingonastring",
+              "games": 2,
+              "wins": 0,
+              "draws": 0,
+              "losses": 2,
+              "points": 0.0
+            },
+            {
+              "username": "kyljys",
               "games": 2,
               "wins": 0,
               "draws": 0,
@@ -66971,8 +67105,8 @@
                 }
               ],
               "matchResult": {
-                "ourScore": 5,
-                "opponentScore": 4,
+                "ourScore": 6,
+                "opponentScore": 5,
                 "result": "unknown"
               },
               "playerStats": {
@@ -66995,14 +67129,14 @@
                   "losses": 1
                 },
                 "legit_chess411": {
-                  "games": 1,
+                  "games": 2,
                   "wins": 1,
                   "draws": 0,
-                  "losses": 0
+                  "losses": 1
                 },
                 "moderate_force": {
-                  "games": 1,
-                  "wins": 1,
+                  "games": 2,
+                  "wins": 2,
                   "draws": 0,
                   "losses": 0
                 },
@@ -67526,19 +67660,19 @@
               "points": 2.0
             },
             {
-              "username": "legit_chess411",
-              "games": 1,
-              "wins": 1,
+              "username": "moderate_force",
+              "games": 2,
+              "wins": 2,
               "draws": 0,
               "losses": 0,
-              "points": 1.0
+              "points": 2.0
             },
             {
-              "username": "moderate_force",
-              "games": 1,
+              "username": "legit_chess411",
+              "games": 2,
               "wins": 1,
               "draws": 0,
-              "losses": 0,
+              "losses": 1,
               "points": 1.0
             },
             {
@@ -73207,15 +73341,15 @@
               ],
               "matchResult": {
                 "ourScore": 16,
-                "opponentScore": 10,
+                "opponentScore": 11,
                 "result": "unknown"
               },
               "playerStats": {
                 "acrach": {
-                  "games": 1,
+                  "games": 2,
                   "wins": 1,
                   "draws": 0,
-                  "losses": 0
+                  "losses": 1
                 },
                 "arni2808h": {
                   "games": 2,
@@ -76698,7 +76832,7 @@
                   },
                   {
                     "username": "russdomingo",
-                    "rating": 1205,
+                    "rating": 1224,
                     "timeoutPercent": 0
                   },
                   {
@@ -76731,6 +76865,11 @@
                   {
                     "username": "tomriddle123",
                     "rating": 1480,
+                    "timeoutPercent": 0
+                  },
+                  {
+                    "username": "mikiss1992",
+                    "rating": 1461,
                     "timeoutPercent": 0
                   },
                   {
@@ -76770,7 +76909,7 @@
                   },
                   {
                     "username": "aarcaro",
-                    "rating": 1019,
+                    "rating": 1023,
                     "timeoutPercent": 0
                   },
                   {
@@ -76787,7 +76926,7 @@
               },
               "registeredPlayers": {
                 "our": 11,
-                "opponent": 12
+                "opponent": 13
               },
               "registrationHistory": [
                 {
@@ -76967,6 +77106,22 @@
                     "added": [],
                     "removed": []
                   }
+                },
+                {
+                  "ts": "2026-12-17T03:05:21Z",
+                  "our": {
+                    "added": [],
+                    "removed": []
+                  },
+                  "opp": {
+                    "added": [
+                      {
+                        "username": "mikiss1992",
+                        "rating": 1461
+                      }
+                    ],
+                    "removed": []
+                  }
                 }
               ]
             },
@@ -76998,11 +77153,17 @@
                 }
               ],
               "matchResult": {
-                "ourScore": 0,
+                "ourScore": 1,
                 "opponentScore": 1,
                 "result": "unknown"
               },
               "playerStats": {
+                "nihil92": {
+                  "games": 1,
+                  "wins": 1,
+                  "draws": 0,
+                  "losses": 0
+                },
                 "nooksack": {
                   "games": 1,
                   "wins": 0,
@@ -77709,6 +77870,14 @@
               "points": 2.5
             },
             {
+              "username": "nihil92",
+              "games": 7,
+              "wins": 2,
+              "draws": 1,
+              "losses": 4,
+              "points": 2.5
+            },
+            {
               "username": "dinesh-nivi",
               "games": 2,
               "wins": 2,
@@ -78125,14 +78294,6 @@
               "points": 1.5
             },
             {
-              "username": "nihil92",
-              "games": 6,
-              "wins": 1,
-              "draws": 1,
-              "losses": 4,
-              "points": 1.5
-            },
-            {
               "username": "plamen196565",
               "games": 8,
               "wins": 1,
@@ -78142,14 +78303,6 @@
             },
             {
               "username": "1funkseoulbrutha",
-              "games": 1,
-              "wins": 1,
-              "draws": 0,
-              "losses": 0,
-              "points": 1.0
-            },
-            {
-              "username": "acrach",
               "games": 1,
               "wins": 1,
               "draws": 0,
@@ -78246,6 +78399,14 @@
             },
             {
               "username": "meep7_up",
+              "games": 2,
+              "wins": 1,
+              "draws": 0,
+              "losses": 1,
+              "points": 1.0
+            },
+            {
+              "username": "acrach",
               "games": 2,
               "wins": 1,
               "draws": 0,
@@ -80604,6 +80765,343 @@
               ]
             },
             {
+              "round": "R4",
+              "status": "in_progress",
+              "matchId": "https://api.chess.com/pub/match/2007354",
+              "matchUrl": "https://api.chess.com/pub/match/2007354",
+              "matchWebUrl": "https://www.chess.com/club/matches/2007354",
+              "name": "TCMAC ARENA S3 PLAYOFF R4: 1 day per move club vs Earthlings United",
+              "startTime": 1792144983,
+              "endTime": null,
+              "boards": 9,
+              "apiMetadata": {
+                "maxRating": null,
+                "minRating": null,
+                "rules": "chess960",
+                "timeControl": "1/259200",
+                "boards": 9
+              },
+              "teams": [
+                {
+                  "name": "1 day per move club",
+                  "clubId": "1-day-per-move-club"
+                },
+                {
+                  "name": "Earthlings United",
+                  "clubId": "earthlings-united"
+                }
+              ],
+              "matchResult": {
+                "ourScore": 9,
+                "opponentScore": 3,
+                "result": "unknown"
+              },
+              "playerStats": {
+                "arnav880": {
+                  "games": 2,
+                  "wins": 2,
+                  "draws": 0,
+                  "losses": 0
+                },
+                "kyljys": {
+                  "games": 1,
+                  "wins": 1,
+                  "draws": 0,
+                  "losses": 0
+                },
+                "mastermatthew52": {
+                  "games": 1,
+                  "wins": 1,
+                  "draws": 0,
+                  "losses": 0
+                },
+                "mbemmmmm": {
+                  "games": 2,
+                  "wins": 0,
+                  "draws": 0,
+                  "losses": 2
+                },
+                "ninburg": {
+                  "games": 2,
+                  "wins": 1,
+                  "draws": 0,
+                  "losses": 1
+                },
+                "pawngrabber1204": {
+                  "games": 2,
+                  "wins": 2,
+                  "draws": 0,
+                  "losses": 0
+                },
+                "zookid": {
+                  "games": 2,
+                  "wins": 2,
+                  "draws": 0,
+                  "losses": 0
+                }
+              },
+              "opponentClubId": "earthlings-united",
+              "minTeamPlayers": 5,
+              "registrationHistory": [
+                {
+                  "ts": "2026-10-03T23:52:43Z",
+                  "our": {
+                    "added": [
+                      {
+                        "username": "18032013dung",
+                        "rating": 1009
+                      },
+                      {
+                        "username": "alangoode108",
+                        "rating": 660
+                      },
+                      {
+                        "username": "benej_6",
+                        "rating": 1238
+                      },
+                      {
+                        "username": "dchapman196",
+                        "rating": 1024
+                      },
+                      {
+                        "username": "giridharka07",
+                        "rating": 1108
+                      },
+                      {
+                        "username": "graybeard206",
+                        "rating": 400
+                      },
+                      {
+                        "username": "jonhanu",
+                        "rating": 1260
+                      },
+                      {
+                        "username": "lezama1972",
+                        "rating": 1726
+                      },
+                      {
+                        "username": "marcel795",
+                        "rating": 722
+                      },
+                      {
+                        "username": "mastermatthew52",
+                        "rating": 1530
+                      },
+                      {
+                        "username": "meep7_up",
+                        "rating": 1181
+                      },
+                      {
+                        "username": "mpbmusic",
+                        "rating": 1247
+                      },
+                      {
+                        "username": "ninburg",
+                        "rating": 1417
+                      },
+                      {
+                        "username": "russdomingo",
+                        "rating": 1040
+                      }
+                    ],
+                    "removed": []
+                  },
+                  "opp": {
+                    "added": [
+                      {
+                        "username": "biyangdo",
+                        "rating": 1881
+                      },
+                      {
+                        "username": "leitzwolf",
+                        "rating": 1704
+                      },
+                      {
+                        "username": "ruband",
+                        "rating": 970
+                      },
+                      {
+                        "username": "sumand",
+                        "rating": 1432
+                      },
+                      {
+                        "username": "tournamentix",
+                        "rating": 1256
+                      }
+                    ],
+                    "removed": []
+                  }
+                },
+                {
+                  "ts": "2026-10-04T23:13:10Z",
+                  "our": {
+                    "added": [
+                      {
+                        "username": "kyljys",
+                        "rating": 1514
+                      }
+                    ],
+                    "removed": []
+                  },
+                  "opp": {
+                    "added": [],
+                    "removed": []
+                  }
+                },
+                {
+                  "ts": "2026-10-05T23:14:14Z",
+                  "our": {
+                    "added": [
+                      {
+                        "username": "mrcahoon",
+                        "rating": 1078
+                      }
+                    ],
+                    "removed": []
+                  },
+                  "opp": {
+                    "added": [
+                      {
+                        "username": "orval84",
+                        "rating": 1438
+                      }
+                    ],
+                    "removed": []
+                  }
+                },
+                {
+                  "ts": "2026-10-07T23:13:24Z",
+                  "our": {
+                    "added": [
+                      {
+                        "username": "arnav880",
+                        "rating": 1570
+                      }
+                    ],
+                    "removed": []
+                  },
+                  "opp": {
+                    "added": [],
+                    "removed": []
+                  }
+                },
+                {
+                  "ts": "2026-10-09T23:13:46Z",
+                  "our": {
+                    "added": [
+                      {
+                        "username": "pawngrabber1204",
+                        "rating": 1440
+                      }
+                    ],
+                    "removed": []
+                  },
+                  "opp": {
+                    "added": [
+                      {
+                        "username": "fitil",
+                        "rating": 1305
+                      }
+                    ],
+                    "removed": []
+                  }
+                },
+                {
+                  "ts": "2026-10-10T23:13:54Z",
+                  "our": {
+                    "added": [],
+                    "removed": [
+                      {
+                        "username": "18032013dung",
+                        "rating": 1009
+                      },
+                      {
+                        "username": "benej_6",
+                        "rating": 1243
+                      }
+                    ]
+                  },
+                  "opp": {
+                    "added": [],
+                    "removed": []
+                  }
+                },
+                {
+                  "ts": "2026-10-11T23:13:59Z",
+                  "our": {
+                    "added": [],
+                    "removed": []
+                  },
+                  "opp": {
+                    "added": [
+                      {
+                        "username": "acarmona76",
+                        "rating": 1221
+                      },
+                      {
+                        "username": "wagnergangini",
+                        "rating": 1410
+                      }
+                    ],
+                    "removed": []
+                  }
+                },
+                {
+                  "ts": "2026-10-12T23:14:31Z",
+                  "our": {
+                    "added": [
+                      {
+                        "username": "mbemmmmm",
+                        "rating": 1305
+                      }
+                    ],
+                    "removed": []
+                  },
+                  "opp": {
+                    "added": [],
+                    "removed": []
+                  }
+                },
+                {
+                  "ts": "2026-10-13T23:11:44Z",
+                  "our": {
+                    "added": [
+                      {
+                        "username": "zookid",
+                        "rating": 1394
+                      }
+                    ],
+                    "removed": []
+                  },
+                  "opp": {
+                    "added": [
+                      {
+                        "username": "frightknight3",
+                        "rating": 400
+                      }
+                    ],
+                    "removed": []
+                  }
+                },
+                {
+                  "ts": "2026-10-14T23:12:50Z",
+                  "our": {
+                    "added": [],
+                    "removed": []
+                  },
+                  "opp": {
+                    "added": [],
+                    "removed": [
+                      {
+                        "username": "frightknight3",
+                        "rating": 400
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
               "round": "NA",
               "status": "in_progress",
               "matchId": "https://api.chess.com/pub/match/2012816",
@@ -80631,8 +81129,8 @@
                 }
               ],
               "matchResult": {
-                "ourScore": 21,
-                "opponentScore": 47,
+                "ourScore": 22,
+                "opponentScore": 48,
                 "result": "unknown"
               },
               "playerStats": {
@@ -80759,10 +81257,10 @@
                   "losses": 1
                 },
                 "liyurt": {
-                  "games": 1,
+                  "games": 2,
                   "wins": 0,
                   "draws": 0,
-                  "losses": 1
+                  "losses": 2
                 },
                 "marcel795": {
                   "games": 2,
@@ -80844,8 +81342,8 @@
                   "losses": 1
                 },
                 "samansalehian": {
-                  "games": 1,
-                  "wins": 1,
+                  "games": 2,
+                  "wins": 2,
                   "draws": 0,
                   "losses": 0
                 },
@@ -81295,18 +81793,26 @@
             },
             {
               "username": "mastermatthew52",
-              "games": 4,
-              "wins": 3,
+              "games": 5,
+              "wins": 4,
               "draws": 0,
               "losses": 1,
-              "points": 3.0
+              "points": 4.0
             },
             {
               "username": "kyljys",
-              "games": 5,
-              "wins": 3,
+              "games": 6,
+              "wins": 4,
               "draws": 0,
               "losses": 2,
+              "points": 4.0
+            },
+            {
+              "username": "ninburg",
+              "games": 8,
+              "wins": 3,
+              "draws": 0,
+              "losses": 5,
               "points": 3.0
             },
             {
@@ -81343,6 +81849,38 @@
             },
             {
               "username": "gigikekeluk",
+              "games": 2,
+              "wins": 2,
+              "draws": 0,
+              "losses": 0,
+              "points": 2.0
+            },
+            {
+              "username": "arnav880",
+              "games": 2,
+              "wins": 2,
+              "draws": 0,
+              "losses": 0,
+              "points": 2.0
+            },
+            {
+              "username": "pawngrabber1204",
+              "games": 2,
+              "wins": 2,
+              "draws": 0,
+              "losses": 0,
+              "points": 2.0
+            },
+            {
+              "username": "zookid",
+              "games": 2,
+              "wins": 2,
+              "draws": 0,
+              "losses": 0,
+              "points": 2.0
+            },
+            {
+              "username": "samansalehian",
               "games": 2,
               "wins": 2,
               "draws": 0,
@@ -81398,14 +81936,6 @@
               "points": 2.0
             },
             {
-              "username": "ninburg",
-              "games": 6,
-              "wins": 2,
-              "draws": 0,
-              "losses": 4,
-              "points": 2.0
-            },
-            {
               "username": "circustent",
               "games": 2,
               "wins": 1,
@@ -81438,14 +81968,6 @@
               "points": 1.0
             },
             {
-              "username": "samansalehian",
-              "games": 1,
-              "wins": 1,
-              "draws": 0,
-              "losses": 0,
-              "points": 1.0
-            },
-            {
               "username": "elefant82",
               "games": 2,
               "wins": 1,
@@ -81455,14 +81977,6 @@
             },
             {
               "username": "jakecook4",
-              "games": 2,
-              "wins": 1,
-              "draws": 0,
-              "losses": 1,
-              "points": 1.0
-            },
-            {
-              "username": "mbemmmmm",
               "games": 2,
               "wins": 1,
               "draws": 0,
@@ -81566,6 +82080,14 @@
               "points": 1.0
             },
             {
+              "username": "mbemmmmm",
+              "games": 4,
+              "wins": 1,
+              "draws": 0,
+              "losses": 3,
+              "points": 1.0
+            },
+            {
               "username": "zarion11",
               "games": 1,
               "wins": 0,
@@ -81607,14 +82129,6 @@
             },
             {
               "username": "jojjo7777",
-              "games": 1,
-              "wins": 0,
-              "draws": 0,
-              "losses": 1,
-              "points": 0.0
-            },
-            {
-              "username": "liyurt",
               "games": 1,
               "wins": 0,
               "draws": 0,
@@ -81671,6 +82185,14 @@
             },
             {
               "username": "kolodia",
+              "games": 2,
+              "wins": 0,
+              "draws": 0,
+              "losses": 2,
+              "points": 0.0
+            },
+            {
+              "username": "liyurt",
               "games": 2,
               "wins": 0,
               "draws": 0,
@@ -81739,7 +82261,8 @@
             "dateResolvedMatches": [],
             "observedRounds": [
               "R2",
-              "R3"
+              "R3",
+              "R4"
             ]
           }
         },
@@ -83204,6 +83727,684 @@
               ]
             },
             {
+              "round": "R2",
+              "status": "in_progress",
+              "matchId": "https://api.chess.com/pub/match/2010118",
+              "matchUrl": "https://api.chess.com/pub/match/2010118",
+              "matchWebUrl": "https://www.chess.com/club/matches/2010118",
+              "name": "TCMAC BATTLE of the LEGIONS MASTER R2: Beautiful Romania vs 1 day per move club",
+              "startTime": 1792749784,
+              "endTime": null,
+              "boards": 38,
+              "apiMetadata": {
+                "maxRating": null,
+                "minRating": null,
+                "rules": "chess",
+                "timeControl": "1/259200",
+                "boards": 38
+              },
+              "teams": [
+                {
+                  "name": "Beautiful Romania",
+                  "clubId": "beautiful-romania"
+                },
+                {
+                  "name": "1 day per move club",
+                  "clubId": "1-day-per-move-club"
+                }
+              ],
+              "matchResult": {
+                "ourScore": 34,
+                "opponentScore": 29,
+                "result": "unknown"
+              },
+              "playerStats": {
+                "adevese": {
+                  "games": 1,
+                  "wins": 1,
+                  "draws": 0,
+                  "losses": 0
+                },
+                "andy67123": {
+                  "games": 2,
+                  "wins": 1,
+                  "draws": 0,
+                  "losses": 1
+                },
+                "arni2808h": {
+                  "games": 2,
+                  "wins": 2,
+                  "draws": 0,
+                  "losses": 0
+                },
+                "badlandrew646": {
+                  "games": 2,
+                  "wins": 1,
+                  "draws": 1,
+                  "losses": 0
+                },
+                "bahlai": {
+                  "games": 2,
+                  "wins": 1,
+                  "draws": 0,
+                  "losses": 1
+                },
+                "bursey01": {
+                  "games": 2,
+                  "wins": 0,
+                  "draws": 0,
+                  "losses": 2,
+                  "timeouts": 2
+                },
+                "cssandrea": {
+                  "games": 2,
+                  "wins": 0,
+                  "draws": 1,
+                  "losses": 1
+                },
+                "dagomontoya": {
+                  "games": 2,
+                  "wins": 2,
+                  "draws": 0,
+                  "losses": 0
+                },
+                "elefant82": {
+                  "games": 2,
+                  "wins": 2,
+                  "draws": 0,
+                  "losses": 0
+                },
+                "giampiero111": {
+                  "games": 2,
+                  "wins": 1,
+                  "draws": 0,
+                  "losses": 1
+                },
+                "guzoder_840": {
+                  "games": 1,
+                  "wins": 0,
+                  "draws": 0,
+                  "losses": 1
+                },
+                "how2blunder_gm": {
+                  "games": 2,
+                  "wins": 1,
+                  "draws": 0,
+                  "losses": 1
+                },
+                "jaypi_fromla": {
+                  "games": 2,
+                  "wins": 0,
+                  "draws": 0,
+                  "losses": 2
+                },
+                "kabu_kazenene": {
+                  "games": 2,
+                  "wins": 1,
+                  "draws": 0,
+                  "losses": 1
+                },
+                "killerdentist": {
+                  "games": 2,
+                  "wins": 0,
+                  "draws": 0,
+                  "losses": 2,
+                  "timeouts": 2
+                },
+                "leonidl2020": {
+                  "games": 2,
+                  "wins": 1,
+                  "draws": 1,
+                  "losses": 0
+                },
+                "mastermatthew52": {
+                  "games": 2,
+                  "wins": 2,
+                  "draws": 0,
+                  "losses": 0
+                },
+                "mbemmmmm": {
+                  "games": 2,
+                  "wins": 0,
+                  "draws": 0,
+                  "losses": 2
+                },
+                "mpbmusic": {
+                  "games": 2,
+                  "wins": 1,
+                  "draws": 0,
+                  "losses": 1
+                },
+                "mrcahoon": {
+                  "games": 2,
+                  "wins": 1,
+                  "draws": 0,
+                  "losses": 1
+                },
+                "nasadusthead": {
+                  "games": 2,
+                  "wins": 1,
+                  "draws": 0,
+                  "losses": 1
+                },
+                "nihil92": {
+                  "games": 2,
+                  "wins": 0,
+                  "draws": 0,
+                  "losses": 2
+                },
+                "ninburg": {
+                  "games": 2,
+                  "wins": 0,
+                  "draws": 0,
+                  "losses": 2
+                },
+                "persepolis46": {
+                  "games": 2,
+                  "wins": 2,
+                  "draws": 0,
+                  "losses": 0
+                },
+                "pizzasupreme": {
+                  "games": 2,
+                  "wins": 2,
+                  "draws": 0,
+                  "losses": 0
+                },
+                "qais64r": {
+                  "games": 2,
+                  "wins": 2,
+                  "draws": 0,
+                  "losses": 0
+                },
+                "rk8": {
+                  "games": 2,
+                  "wins": 1,
+                  "draws": 1,
+                  "losses": 0
+                },
+                "rounaknaphade": {
+                  "games": 2,
+                  "wins": 1,
+                  "draws": 0,
+                  "losses": 1
+                },
+                "samansalehian": {
+                  "games": 2,
+                  "wins": 2,
+                  "draws": 0,
+                  "losses": 0
+                },
+                "sasaycudasay": {
+                  "games": 2,
+                  "wins": 1,
+                  "draws": 0,
+                  "losses": 1
+                },
+                "tnntf": {
+                  "games": 2,
+                  "wins": 2,
+                  "draws": 0,
+                  "losses": 0
+                },
+                "zeerobs": {
+                  "games": 2,
+                  "wins": 0,
+                  "draws": 0,
+                  "losses": 2
+                },
+                "zvizkeleti": {
+                  "games": 1,
+                  "wins": 0,
+                  "draws": 0,
+                  "losses": 1
+                }
+              },
+              "opponentClubId": "beautiful-romania",
+              "minTeamPlayers": 10,
+              "registrationHistory": [
+                {
+                  "ts": "2026-10-09T23:13:46Z",
+                  "our": {
+                    "added": [
+                      {
+                        "username": "adevese",
+                        "rating": 1013
+                      },
+                      {
+                        "username": "andy67123",
+                        "rating": 1746
+                      },
+                      {
+                        "username": "arni2808h",
+                        "rating": 1455
+                      },
+                      {
+                        "username": "badlandrew646",
+                        "rating": 1455
+                      },
+                      {
+                        "username": "bahlai",
+                        "rating": 1312
+                      },
+                      {
+                        "username": "benej_6",
+                        "rating": 1402
+                      },
+                      {
+                        "username": "chesstonkutch",
+                        "rating": 1047
+                      },
+                      {
+                        "username": "killerdentist",
+                        "rating": 1508
+                      },
+                      {
+                        "username": "kyljys",
+                        "rating": 1577
+                      },
+                      {
+                        "username": "langtrys",
+                        "rating": 904
+                      },
+                      {
+                        "username": "marcel795",
+                        "rating": 872
+                      },
+                      {
+                        "username": "mastermatthew52",
+                        "rating": 1632
+                      },
+                      {
+                        "username": "nasadusthead",
+                        "rating": 1240
+                      },
+                      {
+                        "username": "ninburg",
+                        "rating": 1609
+                      },
+                      {
+                        "username": "persepolis46",
+                        "rating": 1449
+                      },
+                      {
+                        "username": "qais64r",
+                        "rating": 1238
+                      },
+                      {
+                        "username": "sasaycudasay",
+                        "rating": 931
+                      }
+                    ],
+                    "removed": []
+                  },
+                  "opp": {
+                    "added": [
+                      {
+                        "username": "danibuia",
+                        "rating": 959
+                      },
+                      {
+                        "username": "emiliann",
+                        "rating": 1027
+                      },
+                      {
+                        "username": "filipski73",
+                        "rating": 1231
+                      },
+                      {
+                        "username": "gigel_bastan",
+                        "rating": 1423
+                      },
+                      {
+                        "username": "i-was-playing-fair",
+                        "rating": 1224
+                      },
+                      {
+                        "username": "kapablanca63",
+                        "rating": 1190
+                      },
+                      {
+                        "username": "marians57",
+                        "rating": 1551
+                      },
+                      {
+                        "username": "predadan79",
+                        "rating": 1460
+                      },
+                      {
+                        "username": "raducioban",
+                        "rating": 1315
+                      },
+                      {
+                        "username": "sadbat1122",
+                        "rating": 1446
+                      }
+                    ],
+                    "removed": []
+                  }
+                },
+                {
+                  "ts": "2026-10-10T23:13:54Z",
+                  "our": {
+                    "added": [
+                      {
+                        "username": "bursey01",
+                        "rating": 1682
+                      },
+                      {
+                        "username": "lezama1972",
+                        "rating": 1794
+                      },
+                      {
+                        "username": "zvizkeleti",
+                        "rating": 1221
+                      }
+                    ],
+                    "removed": []
+                  },
+                  "opp": {
+                    "added": [
+                      {
+                        "username": "lordonny",
+                        "rating": 1145
+                      },
+                      {
+                        "username": "lvali40",
+                        "rating": 1410
+                      },
+                      {
+                        "username": "tananicu",
+                        "rating": 1406
+                      }
+                    ],
+                    "removed": []
+                  }
+                },
+                {
+                  "ts": "2026-10-11T23:13:59Z",
+                  "our": {
+                    "added": [],
+                    "removed": [
+                      {
+                        "username": "benej_6",
+                        "rating": 1376
+                      }
+                    ]
+                  },
+                  "opp": {
+                    "added": [
+                      {
+                        "username": "herghe",
+                        "rating": 1199
+                      },
+                      {
+                        "username": "thiamarkos",
+                        "rating": 1184
+                      }
+                    ],
+                    "removed": []
+                  }
+                },
+                {
+                  "ts": "2026-10-12T23:14:31Z",
+                  "our": {
+                    "added": [
+                      {
+                        "username": "mbemmmmm",
+                        "rating": 1407
+                      }
+                    ],
+                    "removed": []
+                  },
+                  "opp": {
+                    "added": [
+                      {
+                        "username": "dicualexandruion",
+                        "rating": 1573
+                      }
+                    ],
+                    "removed": []
+                  }
+                },
+                {
+                  "ts": "2026-10-13T23:11:44Z",
+                  "our": {
+                    "added": [],
+                    "removed": []
+                  },
+                  "opp": {
+                    "added": [
+                      {
+                        "username": "liviudum",
+                        "rating": 1454
+                      },
+                      {
+                        "username": "silviu_76",
+                        "rating": 1245
+                      }
+                    ],
+                    "removed": []
+                  }
+                },
+                {
+                  "ts": "2026-10-16T23:11:34Z",
+                  "our": {
+                    "added": [],
+                    "removed": []
+                  },
+                  "opp": {
+                    "added": [
+                      {
+                        "username": "chessmate_mind",
+                        "rating": 1166
+                      }
+                    ],
+                    "removed": []
+                  }
+                },
+                {
+                  "ts": "2026-10-17T23:10:42Z",
+                  "our": {
+                    "added": [
+                      {
+                        "username": "nihil92",
+                        "rating": 1149
+                      }
+                    ],
+                    "removed": []
+                  },
+                  "opp": {
+                    "added": [
+                      {
+                        "username": "alexandru_rad",
+                        "rating": 1473
+                      },
+                      {
+                        "username": "bold17a",
+                        "rating": 1202
+                      },
+                      {
+                        "username": "catalin_radu1",
+                        "rating": 1261
+                      },
+                      {
+                        "username": "crris72",
+                        "rating": 1443
+                      },
+                      {
+                        "username": "lgcovasa",
+                        "rating": 1438
+                      },
+                      {
+                        "username": "nickadvocate",
+                        "rating": 1092
+                      },
+                      {
+                        "username": "nicko2009",
+                        "rating": 1967
+                      },
+                      {
+                        "username": "sorin_lepadat",
+                        "rating": 1426
+                      },
+                      {
+                        "username": "zari72",
+                        "rating": 1620
+                      }
+                    ],
+                    "removed": []
+                  }
+                },
+                {
+                  "ts": "2026-10-18T23:11:19Z",
+                  "our": {
+                    "added": [],
+                    "removed": []
+                  },
+                  "opp": {
+                    "added": [
+                      {
+                        "username": "mariuscalin",
+                        "rating": 1639
+                      },
+                      {
+                        "username": "mihaidumitru",
+                        "rating": 1568
+                      },
+                      {
+                        "username": "murock",
+                        "rating": 1282
+                      },
+                      {
+                        "username": "ro-vn",
+                        "rating": 1010
+                      },
+                      {
+                        "username": "schnell850",
+                        "rating": 1199
+                      },
+                      {
+                        "username": "serghie1",
+                        "rating": 1492
+                      }
+                    ],
+                    "removed": []
+                  }
+                },
+                {
+                  "ts": "2026-10-21T23:12:18Z",
+                  "our": {
+                    "added": [
+                      {
+                        "username": "nfogaras",
+                        "rating": 2024
+                      }
+                    ],
+                    "removed": []
+                  },
+                  "opp": {
+                    "added": [
+                      {
+                        "username": "ctrl678",
+                        "rating": 1292
+                      },
+                      {
+                        "username": "polpol24",
+                        "rating": 1341
+                      }
+                    ],
+                    "removed": []
+                  }
+                },
+                {
+                  "ts": "2026-10-22T23:13:02Z",
+                  "our": {
+                    "added": [
+                      {
+                        "username": "botw26",
+                        "rating": 1033
+                      },
+                      {
+                        "username": "cssandrea",
+                        "rating": 1039
+                      },
+                      {
+                        "username": "dagomontoya",
+                        "rating": 1517
+                      },
+                      {
+                        "username": "elefant82",
+                        "rating": 1636
+                      },
+                      {
+                        "username": "giampiero111",
+                        "rating": 1274
+                      },
+                      {
+                        "username": "guzoder_840",
+                        "rating": 1113
+                      },
+                      {
+                        "username": "jaypi_fromla",
+                        "rating": 1179
+                      },
+                      {
+                        "username": "kabu_the_heathen",
+                        "rating": 1725
+                      },
+                      {
+                        "username": "leonidl2020",
+                        "rating": 1891
+                      },
+                      {
+                        "username": "mpbmusic",
+                        "rating": 1440
+                      },
+                      {
+                        "username": "mrcahoon",
+                        "rating": 1264
+                      },
+                      {
+                        "username": "pizzasupreme",
+                        "rating": 1883
+                      },
+                      {
+                        "username": "rk8",
+                        "rating": 1528
+                      },
+                      {
+                        "username": "rounaknaphade",
+                        "rating": 1564
+                      },
+                      {
+                        "username": "tnntf",
+                        "rating": 1905
+                      },
+                      {
+                        "username": "zarathousjim",
+                        "rating": 1467
+                      },
+                      {
+                        "username": "zeerobs",
+                        "rating": 1290
+                      }
+                    ],
+                    "removed": []
+                  },
+                  "opp": {
+                    "added": [
+                      {
+                        "username": "mihaivcf",
+                        "rating": 1518
+                      }
+                    ],
+                    "removed": []
+                  }
+                }
+              ]
+            },
+            {
               "round": "R3",
               "status": "in_progress",
               "matchId": "https://api.chess.com/pub/match/5001014",
@@ -83838,11 +85039,27 @@
           ],
           "leaderboard": [
             {
+              "username": "persepolis46",
+              "games": 4,
+              "wins": 4,
+              "draws": 0,
+              "losses": 0,
+              "points": 4.0
+            },
+            {
               "username": "fisch-brasil",
               "games": 4,
               "wins": 3,
               "draws": 0,
               "losses": 1,
+              "points": 3.0
+            },
+            {
+              "username": "arni2808h",
+              "games": 6,
+              "wins": 3,
+              "draws": 0,
+              "losses": 3,
               "points": 3.0
             },
             {
@@ -83894,14 +85111,6 @@
               "points": 2.0
             },
             {
-              "username": "persepolis46",
-              "games": 2,
-              "wins": 2,
-              "draws": 0,
-              "losses": 0,
-              "points": 2.0
-            },
-            {
               "username": "rehan_5522",
               "games": 2,
               "wins": 2,
@@ -83911,6 +85120,62 @@
             },
             {
               "username": "russdomingo",
+              "games": 2,
+              "wins": 2,
+              "draws": 0,
+              "losses": 0,
+              "points": 2.0
+            },
+            {
+              "username": "dagomontoya",
+              "games": 2,
+              "wins": 2,
+              "draws": 0,
+              "losses": 0,
+              "points": 2.0
+            },
+            {
+              "username": "elefant82",
+              "games": 2,
+              "wins": 2,
+              "draws": 0,
+              "losses": 0,
+              "points": 2.0
+            },
+            {
+              "username": "mastermatthew52",
+              "games": 2,
+              "wins": 2,
+              "draws": 0,
+              "losses": 0,
+              "points": 2.0
+            },
+            {
+              "username": "pizzasupreme",
+              "games": 2,
+              "wins": 2,
+              "draws": 0,
+              "losses": 0,
+              "points": 2.0
+            },
+            {
+              "username": "qais64r",
+              "games": 2,
+              "wins": 2,
+              "draws": 0,
+              "losses": 0,
+              "points": 2.0
+            },
+            {
+              "username": "samansalehian",
+              "games": 2,
+              "wins": 2,
+              "draws": 0,
+              "losses": 0,
+              "points": 2.0
+            },
+            {
+              "username": "tnntf",
               "games": 2,
               "wins": 2,
               "draws": 0,
@@ -83951,11 +85216,43 @@
             },
             {
               "username": "ninburg",
-              "games": 3,
+              "games": 5,
               "wins": 2,
               "draws": 0,
-              "losses": 1,
+              "losses": 3,
               "points": 2.0
+            },
+            {
+              "username": "badlandrew646",
+              "games": 2,
+              "wins": 1,
+              "draws": 1,
+              "losses": 0,
+              "points": 1.5
+            },
+            {
+              "username": "leonidl2020",
+              "games": 2,
+              "wins": 1,
+              "draws": 1,
+              "losses": 0,
+              "points": 1.5
+            },
+            {
+              "username": "rk8",
+              "games": 2,
+              "wins": 1,
+              "draws": 1,
+              "losses": 0,
+              "points": 1.5
+            },
+            {
+              "username": "adevese",
+              "games": 1,
+              "wins": 1,
+              "draws": 0,
+              "losses": 0,
+              "points": 1.0
             },
             {
               "username": "slayterrax",
@@ -83971,6 +85268,86 @@
               "wins": 1,
               "draws": 0,
               "losses": 0,
+              "points": 1.0
+            },
+            {
+              "username": "andy67123",
+              "games": 2,
+              "wins": 1,
+              "draws": 0,
+              "losses": 1,
+              "points": 1.0
+            },
+            {
+              "username": "bahlai",
+              "games": 2,
+              "wins": 1,
+              "draws": 0,
+              "losses": 1,
+              "points": 1.0
+            },
+            {
+              "username": "giampiero111",
+              "games": 2,
+              "wins": 1,
+              "draws": 0,
+              "losses": 1,
+              "points": 1.0
+            },
+            {
+              "username": "how2blunder_gm",
+              "games": 2,
+              "wins": 1,
+              "draws": 0,
+              "losses": 1,
+              "points": 1.0
+            },
+            {
+              "username": "kabu_kazenene",
+              "games": 2,
+              "wins": 1,
+              "draws": 0,
+              "losses": 1,
+              "points": 1.0
+            },
+            {
+              "username": "mpbmusic",
+              "games": 2,
+              "wins": 1,
+              "draws": 0,
+              "losses": 1,
+              "points": 1.0
+            },
+            {
+              "username": "mrcahoon",
+              "games": 2,
+              "wins": 1,
+              "draws": 0,
+              "losses": 1,
+              "points": 1.0
+            },
+            {
+              "username": "nasadusthead",
+              "games": 2,
+              "wins": 1,
+              "draws": 0,
+              "losses": 1,
+              "points": 1.0
+            },
+            {
+              "username": "rounaknaphade",
+              "games": 2,
+              "wins": 1,
+              "draws": 0,
+              "losses": 1,
+              "points": 1.0
+            },
+            {
+              "username": "sasaycudasay",
+              "games": 2,
+              "wins": 1,
+              "draws": 0,
+              "losses": 1,
               "points": 1.0
             },
             {
@@ -83990,12 +85367,12 @@
               "points": 1.0
             },
             {
-              "username": "arni2808h",
-              "games": 4,
-              "wins": 1,
-              "draws": 0,
-              "losses": 3,
-              "points": 1.0
+              "username": "cssandrea",
+              "games": 2,
+              "wins": 0,
+              "draws": 1,
+              "losses": 1,
+              "points": 0.5
             },
             {
               "username": "otravny_fotr",
@@ -84012,6 +85389,22 @@
               "draws": 1,
               "losses": 1,
               "points": 0.5
+            },
+            {
+              "username": "guzoder_840",
+              "games": 1,
+              "wins": 0,
+              "draws": 0,
+              "losses": 1,
+              "points": 0.0
+            },
+            {
+              "username": "zvizkeleti",
+              "games": 1,
+              "wins": 0,
+              "draws": 0,
+              "losses": 1,
+              "points": 0.0
             },
             {
               "username": "aymanren7",
@@ -84031,6 +85424,54 @@
             },
             {
               "username": "makar0504",
+              "games": 2,
+              "wins": 0,
+              "draws": 0,
+              "losses": 2,
+              "points": 0.0
+            },
+            {
+              "username": "bursey01",
+              "games": 2,
+              "wins": 0,
+              "draws": 0,
+              "losses": 2,
+              "points": 0.0
+            },
+            {
+              "username": "jaypi_fromla",
+              "games": 2,
+              "wins": 0,
+              "draws": 0,
+              "losses": 2,
+              "points": 0.0
+            },
+            {
+              "username": "killerdentist",
+              "games": 2,
+              "wins": 0,
+              "draws": 0,
+              "losses": 2,
+              "points": 0.0
+            },
+            {
+              "username": "mbemmmmm",
+              "games": 2,
+              "wins": 0,
+              "draws": 0,
+              "losses": 2,
+              "points": 0.0
+            },
+            {
+              "username": "nihil92",
+              "games": 2,
+              "wins": 0,
+              "draws": 0,
+              "losses": 2,
+              "points": 0.0
+            },
+            {
+              "username": "zeerobs",
               "games": 2,
               "wins": 0,
               "draws": 0,
@@ -84113,6 +85554,7 @@
             "dateResolvedMatches": [],
             "observedRounds": [
               "R1",
+              "R2",
               "R3"
             ]
           }
@@ -90349,10 +91791,16 @@
               ],
               "matchResult": {
                 "ourScore": 3,
-                "opponentScore": 1,
+                "opponentScore": 2,
                 "result": "unknown"
               },
               "playerStats": {
+                "gogsy1999": {
+                  "games": 1,
+                  "wins": 0,
+                  "draws": 0,
+                  "losses": 1
+                },
                 "ivan_ferreiro": {
                   "games": 2,
                   "wins": 2,
@@ -91066,6 +92514,14 @@
             },
             {
               "username": "zeerobs",
+              "games": 1,
+              "wins": 0,
+              "draws": 0,
+              "losses": 1,
+              "points": 0.0
+            },
+            {
+              "username": "gogsy1999",
               "games": 1,
               "wins": 0,
               "draws": 0,
@@ -94130,12 +95586,17 @@
                   },
                   {
                     "username": "nihil92",
-                    "rating": 1103,
+                    "rating": 1094,
                     "timeoutPercent": 0
                   },
                   {
                     "username": "albaney",
-                    "rating": 1072,
+                    "rating": 1066,
+                    "timeoutPercent": 0
+                  },
+                  {
+                    "username": "cssandrea",
+                    "rating": 1049,
                     "timeoutPercent": 0
                   },
                   {
@@ -94144,28 +95605,23 @@
                     "timeoutPercent": 10
                   },
                   {
-                    "username": "cssandrea",
-                    "rating": 1036,
-                    "timeoutPercent": 0
-                  },
-                  {
                     "username": "smokinjeep",
-                    "rating": 1030,
+                    "rating": 1028,
                     "timeoutPercent": 0
                   },
                   {
                     "username": "alangoode108",
-                    "rating": 929,
+                    "rating": 927,
                     "timeoutPercent": 4
                   },
                   {
                     "username": "marcel795",
-                    "rating": 880,
+                    "rating": 889,
                     "timeoutPercent": 0
                   },
                   {
                     "username": "langtrys",
-                    "rating": 868,
+                    "rating": 863,
                     "timeoutPercent": 0
                   },
                   {
@@ -94182,13 +95638,13 @@
                   },
                   {
                     "username": "3b4083",
-                    "rating": 835,
-                    "timeoutPercent": 36
+                    "rating": 850,
+                    "timeoutPercent": 35
                   },
                   {
                     "username": "tasyakot",
-                    "rating": 671,
-                    "timeoutPercent": 58
+                    "rating": 684,
+                    "timeoutPercent": 59
                   },
                   {
                     "username": "pavelkoba",
@@ -99387,7 +100843,7 @@
                 "ourRoster": [
                   {
                     "username": "arni2808h",
-                    "rating": 1427,
+                    "rating": 1422,
                     "timeoutPercent": 0
                   },
                   {
@@ -99397,7 +100853,7 @@
                   },
                   {
                     "username": "malvolio62",
-                    "rating": 1218,
+                    "rating": 1212,
                     "timeoutPercent": 0
                   },
                   {
@@ -99412,39 +100868,39 @@
                   },
                   {
                     "username": "nihil92",
-                    "rating": 1103,
+                    "rating": 1094,
                     "timeoutPercent": 0
                   },
                   {
                     "username": "smokinjeep",
-                    "rating": 1030,
+                    "rating": 1028,
                     "timeoutPercent": 0
                   },
                   {
                     "username": "alangoode108",
-                    "rating": 929,
+                    "rating": 927,
                     "timeoutPercent": 4
                   },
                   {
                     "username": "marcel795",
-                    "rating": 880,
+                    "rating": 889,
                     "timeoutPercent": 0
                   },
                   {
                     "username": "sasaycudasay",
-                    "rating": 849,
-                    "timeoutPercent": 14
+                    "rating": 880,
+                    "timeoutPercent": 13
                   }
                 ],
                 "oppRoster": [
                   {
                     "username": "bensedik_bachir",
-                    "rating": 1187,
+                    "rating": 1191,
                     "timeoutPercent": 0
                   },
                   {
                     "username": "gm_phucluu2016",
-                    "rating": 938,
+                    "rating": 967,
                     "timeoutPercent": 0
                   },
                   {
@@ -101431,7 +102887,7 @@
               ],
               "matchResult": {
                 "ourScore": 51,
-                "opponentScore": 29,
+                "opponentScore": 30,
                 "result": "unknown"
               },
               "playerStats": {
@@ -101536,6 +102992,13 @@
                   "wins": 1,
                   "draws": 0,
                   "losses": 1
+                },
+                "killerdentist": {
+                  "games": 1,
+                  "wins": 0,
+                  "draws": 0,
+                  "losses": 1,
+                  "timeouts": 1
                 },
                 "kokodakec": {
                   "games": 2,
@@ -102539,6 +104002,14 @@
               "points": 0.0
             },
             {
+              "username": "killerdentist",
+              "games": 1,
+              "wins": 0,
+              "draws": 0,
+              "losses": 1,
+              "points": 0.0
+            },
+            {
               "username": "aaravvvvvvvvvv08",
               "games": 2,
               "wins": 0,
@@ -102660,7 +104131,7 @@
                   },
                   {
                     "username": "malvolio62",
-                    "rating": 1218,
+                    "rating": 1212,
                     "timeoutPercent": 0
                   },
                   {
@@ -102670,12 +104141,12 @@
                   },
                   {
                     "username": "nihil92",
-                    "rating": 1094,
+                    "rating": 1105,
                     "timeoutPercent": 0
                   },
                   {
                     "username": "alangoode108",
-                    "rating": 921,
+                    "rating": 917,
                     "timeoutPercent": 4
                   },
                   {
@@ -102691,14 +104162,14 @@
                     "timeoutPercent": 5
                   },
                   {
+                    "username": "luigicarratello",
+                    "rating": 1249,
+                    "timeoutPercent": 3
+                  },
+                  {
                     "username": "alexp70",
                     "rating": 1237,
                     "timeoutPercent": 0
-                  },
-                  {
-                    "username": "luigicarratello",
-                    "rating": 1224,
-                    "timeoutPercent": 3
                   },
                   {
                     "username": "ghostfire1517",
@@ -103907,8 +105378,8 @@
                 }
               ],
               "matchResult": {
-                "ourScore": 3,
-                "opponentScore": 4,
+                "ourScore": 4,
+                "opponentScore": 6,
                 "result": "unknown"
               },
               "playerStats": {
@@ -103924,13 +105395,31 @@
                   "draws": 0,
                   "losses": 0
                 },
+                "gogsy1999": {
+                  "games": 1,
+                  "wins": 0,
+                  "draws": 0,
+                  "losses": 1
+                },
                 "joes31": {
                   "games": 2,
                   "wins": 1,
                   "draws": 0,
                   "losses": 1
                 },
+                "kingonastring": {
+                  "games": 1,
+                  "wins": 0,
+                  "draws": 0,
+                  "losses": 1
+                },
                 "neilbuckeye": {
+                  "games": 1,
+                  "wins": 1,
+                  "draws": 0,
+                  "losses": 0
+                },
+                "ralucapue": {
                   "games": 1,
                   "wins": 1,
                   "draws": 0,
@@ -104702,6 +106191,14 @@
               "points": 1.0
             },
             {
+              "username": "ralucapue",
+              "games": 1,
+              "wins": 1,
+              "draws": 0,
+              "losses": 0,
+              "points": 1.0
+            },
+            {
               "username": "captainchessblunder",
               "games": 2,
               "wins": 1,
@@ -104791,6 +106288,22 @@
             },
             {
               "username": "adevese",
+              "games": 1,
+              "wins": 0,
+              "draws": 0,
+              "losses": 1,
+              "points": 0.0
+            },
+            {
+              "username": "gogsy1999",
+              "games": 1,
+              "wins": 0,
+              "draws": 0,
+              "losses": 1,
+              "points": 0.0
+            },
+            {
+              "username": "kingonastring",
               "games": 1,
               "wins": 0,
               "draws": 0,
@@ -107752,13 +109265,13 @@
               "name": "TCMAC PHOENIX TOURNAMENT 2027 R1: Team Italia vs 1 day per move club",
               "startTime": 1797591600,
               "endTime": null,
-              "boards": 30,
+              "boards": 31,
               "apiMetadata": {
                 "maxRating": null,
                 "minRating": null,
                 "rules": "chess",
                 "timeControl": "1/86400",
-                "boards": 30
+                "boards": 31
               },
               "teams": [
                 {
@@ -107793,7 +109306,7 @@
                   },
                   {
                     "username": "chess_sixty_four",
-                    "rating": 1905,
+                    "rating": 1897,
                     "timeoutPercent": 0
                   },
                   {
@@ -107803,7 +109316,7 @@
                   },
                   {
                     "username": "alfazerozero",
-                    "rating": 1839,
+                    "rating": 1840,
                     "timeoutPercent": 0
                   },
                   {
@@ -107813,7 +109326,7 @@
                   },
                   {
                     "username": "kyljys",
-                    "rating": 1669,
+                    "rating": 1666,
                     "timeoutPercent": 0
                   },
                   {
@@ -107838,7 +109351,7 @@
                   },
                   {
                     "username": "narendra3000",
-                    "rating": 1515,
+                    "rating": 1504,
                     "timeoutPercent": 0
                   },
                   {
@@ -107858,13 +109371,18 @@
                   },
                   {
                     "username": "arni2808h",
-                    "rating": 1418,
+                    "rating": 1422,
                     "timeoutPercent": 0
                   },
                   {
                     "username": "debeginneling",
                     "rating": 1394,
                     "timeoutPercent": 0
+                  },
+                  {
+                    "username": "yao47",
+                    "rating": 1375,
+                    "timeoutPercent": 3
                   },
                   {
                     "username": "andychess4321",
@@ -107878,7 +109396,7 @@
                   },
                   {
                     "username": "peon-4-rey",
-                    "rating": 1321,
+                    "rating": 1319,
                     "timeoutPercent": 0
                   },
                   {
@@ -107888,7 +109406,7 @@
                   },
                   {
                     "username": "malvolio62",
-                    "rating": 1218,
+                    "rating": 1212,
                     "timeoutPercent": 0
                   },
                   {
@@ -107908,22 +109426,22 @@
                   },
                   {
                     "username": "matix200809",
-                    "rating": 1171,
+                    "rating": 1177,
                     "timeoutPercent": 0
                   },
                   {
                     "username": "josepcdc",
-                    "rating": 1131,
+                    "rating": 1140,
                     "timeoutPercent": 1
                   },
                   {
                     "username": "nihil92",
-                    "rating": 1094,
+                    "rating": 1105,
                     "timeoutPercent": 0
                   },
                   {
                     "username": "alangoode108",
-                    "rating": 921,
+                    "rating": 917,
                     "timeoutPercent": 4
                   },
                   {
@@ -107955,7 +109473,7 @@
                   },
                   {
                     "username": "texwillernavajo",
-                    "rating": 1660,
+                    "rating": 1662,
                     "timeoutPercent": 0
                   },
                   {
@@ -107979,6 +109497,11 @@
                     "timeoutPercent": 0
                   },
                   {
+                    "username": "sir_alex_98",
+                    "rating": 1515,
+                    "timeoutPercent": 0
+                  },
+                  {
                     "username": "frasca59",
                     "rating": 1414,
                     "timeoutPercent": 0
@@ -107995,7 +109518,7 @@
                   },
                   {
                     "username": "boiade1971",
-                    "rating": 1352,
+                    "rating": 1362,
                     "timeoutPercent": 11
                   },
                   {
@@ -108005,7 +109528,7 @@
                   },
                   {
                     "username": "cmb60",
-                    "rating": 1172,
+                    "rating": 1168,
                     "timeoutPercent": 0
                   },
                   {
@@ -108055,7 +109578,7 @@
                   },
                   {
                     "username": "lucaol67",
-                    "rating": 1038,
+                    "rating": 1040,
                     "timeoutPercent": 17
                   },
                   {
@@ -108070,7 +109593,7 @@
                   },
                   {
                     "username": "vittoriagiuseppe",
-                    "rating": 999,
+                    "rating": 996,
                     "timeoutPercent": 0
                   },
                   {
@@ -108080,7 +109603,7 @@
                   },
                   {
                     "username": "caicarbo",
-                    "rating": 923,
+                    "rating": 921,
                     "timeoutPercent": 0
                   },
                   {
@@ -108090,7 +109613,7 @@
                   },
                   {
                     "username": "pinthax7",
-                    "rating": 849,
+                    "rating": 869,
                     "timeoutPercent": 0
                   },
                   {
@@ -108106,8 +109629,8 @@
                 ]
               },
               "registeredPlayers": {
-                "our": 30,
-                "opponent": 34
+                "our": 31,
+                "opponent": 35
               },
               "registrationHistory": [
                 {
@@ -108511,6 +110034,27 @@
                       {
                         "username": "forwardpass",
                         "rating": 1602
+                      }
+                    ],
+                    "removed": []
+                  }
+                },
+                {
+                  "ts": "2026-12-17T03:05:21Z",
+                  "our": {
+                    "added": [
+                      {
+                        "username": "yao47",
+                        "rating": 1375
+                      }
+                    ],
+                    "removed": []
+                  },
+                  "opp": {
+                    "added": [
+                      {
+                        "username": "sir_alex_98",
+                        "rating": 1515
                       }
                     ],
                     "removed": []
@@ -109449,8 +110993,8 @@
                 }
               ],
               "matchResult": {
-                "ourScore": 60,
-                "opponentScore": 56,
+                "ourScore": 61,
+                "opponentScore": 57,
                 "result": "unknown"
               },
               "playerStats": {
@@ -109528,10 +111072,11 @@
                   "losses": 0
                 },
                 "buchidele": {
-                  "games": 1,
+                  "games": 2,
                   "wins": 0,
                   "draws": 1,
-                  "losses": 0
+                  "losses": 1,
+                  "timeouts": 1
                 },
                 "bul_master": {
                   "games": 2,
@@ -109661,8 +111206,8 @@
                   "losses": 0
                 },
                 "josepcdc": {
-                  "games": 1,
-                  "wins": 0,
+                  "games": 2,
+                  "wins": 1,
                   "draws": 0,
                   "losses": 1
                 },
@@ -110822,6 +112367,14 @@
               "points": 1.0
             },
             {
+              "username": "josepcdc",
+              "games": 2,
+              "wins": 1,
+              "draws": 0,
+              "losses": 1,
+              "points": 1.0
+            },
+            {
               "username": "jugpotsdam",
               "games": 2,
               "wins": 1,
@@ -110887,10 +112440,10 @@
             },
             {
               "username": "buchidele",
-              "games": 1,
+              "games": 2,
               "wins": 0,
               "draws": 1,
-              "losses": 0,
+              "losses": 1,
               "points": 0.5
             },
             {
@@ -110935,14 +112488,6 @@
             },
             {
               "username": "emiliocba",
-              "games": 1,
-              "wins": 0,
-              "draws": 0,
-              "losses": 1,
-              "points": 0.0
-            },
-            {
-              "username": "josepcdc",
               "games": 1,
               "wins": 0,
               "draws": 0,
@@ -111945,13 +113490,13 @@
                     "timeoutPercent": 0
                   },
                   {
-                    "username": "bahlai",
-                    "rating": 1200,
+                    "username": "russdomingo",
+                    "rating": 1224,
                     "timeoutPercent": 0
                   },
                   {
-                    "username": "russdomingo",
-                    "rating": 1181,
+                    "username": "bahlai",
+                    "rating": 1196,
                     "timeoutPercent": 0
                   },
                   {
@@ -111967,6 +113512,11 @@
                 ],
                 "oppRoster": [
                   {
+                    "username": "bustan8290",
+                    "rating": 1393,
+                    "timeoutPercent": 0
+                  },
+                  {
                     "username": "lggurk",
                     "rating": 1367,
                     "timeoutPercent": 7
@@ -111974,11 +113524,6 @@
                   {
                     "username": "clementine65",
                     "rating": 1338,
-                    "timeoutPercent": 0
-                  },
-                  {
-                    "username": "bustan8290",
-                    "rating": 1292,
                     "timeoutPercent": 0
                   },
                   {
@@ -111998,7 +113543,7 @@
                   },
                   {
                     "username": "pkinnicutt",
-                    "rating": 1155,
+                    "rating": 1158,
                     "timeoutPercent": 0
                   },
                   {
@@ -112018,7 +113563,7 @@
                   },
                   {
                     "username": "bigdurm",
-                    "rating": 1055,
+                    "rating": 1049,
                     "timeoutPercent": 0
                   },
                   {
@@ -112028,17 +113573,17 @@
                   },
                   {
                     "username": "masengabrown",
-                    "rating": 1028,
+                    "rating": 1023,
                     "timeoutPercent": 0
                   },
                   {
                     "username": "carl26",
-                    "rating": 988,
+                    "rating": 1000,
                     "timeoutPercent": 0
                   },
                   {
                     "username": "gordonogilvie",
-                    "rating": 987,
+                    "rating": 995,
                     "timeoutPercent": 0
                   },
                   {
@@ -112052,6 +113597,11 @@
                     "timeoutPercent": 0
                   },
                   {
+                    "username": "vitossio",
+                    "rating": 854,
+                    "timeoutPercent": 0
+                  },
+                  {
                     "username": "fernandoreantaso",
                     "rating": 800,
                     "timeoutPercent": 0
@@ -112060,7 +113610,7 @@
               },
               "registeredPlayers": {
                 "our": 5,
-                "opponent": 18
+                "opponent": 19
               },
               "registrationHistory": [
                 {
@@ -112200,6 +113750,22 @@
                       {
                         "username": "bustan8290",
                         "rating": 1292
+                      }
+                    ],
+                    "removed": []
+                  }
+                },
+                {
+                  "ts": "2026-12-17T03:05:21Z",
+                  "our": {
+                    "added": [],
+                    "removed": []
+                  },
+                  "opp": {
+                    "added": [
+                      {
+                        "username": "vitossio",
+                        "rating": 854
                       }
                     ],
                     "removed": []
@@ -125324,7 +126890,7 @@
                 }
               ],
               "matchResult": {
-                "ourScore": 38,
+                "ourScore": 39,
                 "opponentScore": 14,
                 "result": "unknown"
               },
@@ -125392,6 +126958,12 @@
                 "igor-mne": {
                   "games": 2,
                   "wins": 2,
+                  "draws": 0,
+                  "losses": 0
+                },
+                "iraj6544": {
+                  "games": 1,
+                  "wins": 1,
                   "draws": 0,
                   "losses": 0
                 },
@@ -126366,6 +127938,14 @@
           ],
           "leaderboard": [
             {
+              "username": "iraj6544",
+              "games": 5,
+              "wins": 5,
+              "draws": 0,
+              "losses": 0,
+              "points": 5.0
+            },
+            {
               "username": "mastermatthew52",
               "games": 5,
               "wins": 5,
@@ -126383,14 +127963,6 @@
             },
             {
               "username": "gothic_guitar",
-              "games": 4,
-              "wins": 4,
-              "draws": 0,
-              "losses": 0,
-              "points": 4.0
-            },
-            {
-              "username": "iraj6544",
               "games": 4,
               "wins": 4,
               "draws": 0,
@@ -130206,11 +131778,11 @@
   "globalLeaderboard": [
     {
       "username": "mastermatthew52",
-      "games": 302,
-      "wins": 155,
+      "games": 305,
+      "wins": 158,
       "draws": 57,
       "losses": 90,
-      "points": 183.5
+      "points": 186.5
     },
     {
       "username": "plamen196565",
@@ -130222,19 +131794,27 @@
     },
     {
       "username": "ninburg",
-      "games": 234,
-      "wins": 134,
+      "games": 238,
+      "wins": 135,
       "draws": 24,
-      "losses": 76,
-      "points": 146.0
+      "losses": 79,
+      "points": 147.0
     },
     {
       "username": "legit_chess411",
-      "games": 238,
+      "games": 239,
       "wins": 142,
       "draws": 8,
-      "losses": 88,
+      "losses": 89,
       "points": 146.0
+    },
+    {
+      "username": "elefant82",
+      "games": 220,
+      "wins": 106,
+      "draws": 46,
+      "losses": 68,
+      "points": 129.0
     },
     {
       "username": "mikesexton21",
@@ -130245,20 +131825,12 @@
       "points": 128.0
     },
     {
-      "username": "elefant82",
-      "games": 218,
-      "wins": 104,
-      "draws": 46,
-      "losses": 68,
-      "points": 127.0
-    },
-    {
       "username": "nasadusthead",
-      "games": 204,
-      "wins": 109,
+      "games": 206,
+      "wins": 110,
       "draws": 9,
-      "losses": 86,
-      "points": 113.5
+      "losses": 87,
+      "points": 114.5
     },
     {
       "username": "lampshadow",
@@ -130270,11 +131842,11 @@
     },
     {
       "username": "kyljys",
-      "games": 185,
-      "wins": 100,
+      "games": 187,
+      "wins": 101,
       "draws": 21,
-      "losses": 64,
-      "points": 110.5
+      "losses": 65,
+      "points": 111.5
     },
     {
       "username": "fdo73",
@@ -130310,11 +131882,11 @@
     },
     {
       "username": "arni2808h",
-      "games": 138,
-      "wins": 84,
+      "games": 140,
+      "wins": 86,
       "draws": 10,
       "losses": 44,
-      "points": 89.0
+      "points": 91.0
     },
     {
       "username": "wyattwinter8",
@@ -130326,11 +131898,11 @@
     },
     {
       "username": "nihil92",
-      "games": 184,
-      "wins": 84,
+      "games": 187,
+      "wins": 85,
       "draws": 4,
-      "losses": 96,
-      "points": 86.0
+      "losses": 98,
+      "points": 87.0
     },
     {
       "username": "belgianking98",
@@ -130374,11 +131946,11 @@
     },
     {
       "username": "persepolis46",
-      "games": 102,
-      "wins": 68,
+      "games": 105,
+      "wins": 71,
       "draws": 9,
       "losses": 25,
-      "points": 72.5
+      "points": 75.5
     },
     {
       "username": "zifyh",
@@ -130398,27 +131970,27 @@
     },
     {
       "username": "mrcahoon",
-      "games": 118,
-      "wins": 59,
+      "games": 120,
+      "wins": 60,
       "draws": 4,
-      "losses": 55,
-      "points": 61.0
+      "losses": 56,
+      "points": 62.0
     },
     {
       "username": "iraj6544",
-      "games": 100,
-      "wins": 54,
+      "games": 101,
+      "wins": 55,
       "draws": 5,
       "losses": 41,
-      "points": 56.5
+      "points": 57.5
     },
     {
       "username": "andy67123",
-      "games": 90,
-      "wins": 50,
+      "games": 92,
+      "wins": 51,
       "draws": 11,
-      "losses": 29,
-      "points": 55.5
+      "losses": 30,
+      "points": 56.5
     },
     {
       "username": "fluffy_i",
@@ -130462,10 +132034,10 @@
     },
     {
       "username": "malvolio62",
-      "games": 81,
+      "games": 82,
       "wins": 49,
       "draws": 1,
-      "losses": 31,
+      "losses": 32,
       "points": 49.5
     },
     {
@@ -130541,6 +132113,22 @@
       "points": 43.5
     },
     {
+      "username": "zookid",
+      "games": 70,
+      "wins": 40,
+      "draws": 5,
+      "losses": 25,
+      "points": 42.5
+    },
+    {
+      "username": "marcel795",
+      "games": 79,
+      "wins": 42,
+      "draws": 1,
+      "losses": 36,
+      "points": 42.5
+    },
+    {
       "username": "flsc",
       "games": 72,
       "wins": 37,
@@ -130549,20 +132137,12 @@
       "points": 42.0
     },
     {
-      "username": "marcel795",
-      "games": 78,
-      "wins": 41,
-      "draws": 1,
-      "losses": 36,
-      "points": 41.5
-    },
-    {
-      "username": "zookid",
-      "games": 68,
-      "wins": 38,
-      "draws": 5,
-      "losses": 25,
-      "points": 40.5
+      "username": "badlandrew646",
+      "games": 62,
+      "wins": 34,
+      "draws": 7,
+      "losses": 21,
+      "points": 37.5
     },
     {
       "username": "av_kolchak",
@@ -130571,14 +132151,6 @@
       "draws": 12,
       "losses": 21,
       "points": 37.0
-    },
-    {
-      "username": "badlandrew646",
-      "games": 60,
-      "wins": 33,
-      "draws": 6,
-      "losses": 21,
-      "points": 36.0
     },
     {
       "username": "chesswarrior48",
@@ -130590,11 +132162,11 @@
     },
     {
       "username": "bahlai",
-      "games": 59,
-      "wins": 34,
+      "games": 61,
+      "wins": 35,
       "draws": 1,
-      "losses": 24,
-      "points": 34.5
+      "losses": 25,
+      "points": 35.5
     },
     {
       "username": "the_battlewitch",
@@ -130654,10 +132226,10 @@
     },
     {
       "username": "buchidele",
-      "games": 37,
+      "games": 38,
       "wins": 29,
       "draws": 3,
-      "losses": 5,
+      "losses": 6,
       "points": 30.5
     },
     {
@@ -130693,20 +132265,20 @@
       "points": 29.5
     },
     {
+      "username": "josepcdc",
+      "games": 44,
+      "wins": 29,
+      "draws": 1,
+      "losses": 14,
+      "points": 29.5
+    },
+    {
       "username": "mr_barsukov",
       "games": 46,
       "wins": 26,
       "draws": 7,
       "losses": 13,
       "points": 29.5
-    },
-    {
-      "username": "josepcdc",
-      "games": 43,
-      "wins": 28,
-      "draws": 1,
-      "losses": 14,
-      "points": 28.5
     },
     {
       "username": "ivan_ferreiro",
@@ -130718,10 +132290,10 @@
     },
     {
       "username": "zeerobs",
-      "games": 49,
+      "games": 51,
       "wins": 27,
       "draws": 3,
-      "losses": 19,
+      "losses": 21,
       "points": 28.5
     },
     {
@@ -130757,6 +132329,22 @@
       "points": 26.0
     },
     {
+      "username": "dagomontoya",
+      "games": 48,
+      "wins": 23,
+      "draws": 6,
+      "losses": 19,
+      "points": 26.0
+    },
+    {
+      "username": "russdomingo",
+      "games": 34,
+      "wins": 25,
+      "draws": 1,
+      "losses": 8,
+      "points": 25.5
+    },
+    {
       "username": "willrenan",
       "games": 42,
       "wins": 24,
@@ -130781,28 +132369,12 @@
       "points": 25.0
     },
     {
-      "username": "russdomingo",
-      "games": 33,
-      "wins": 24,
-      "draws": 1,
-      "losses": 8,
-      "points": 24.5
-    },
-    {
       "username": "oldsavage",
       "games": 42,
       "wins": 20,
       "draws": 9,
       "losses": 13,
       "points": 24.5
-    },
-    {
-      "username": "dagomontoya",
-      "games": 46,
-      "wins": 21,
-      "draws": 6,
-      "losses": 19,
-      "points": 24.0
     },
     {
       "username": "mightydragon65",
@@ -130845,6 +132417,14 @@
       "points": 23.0
     },
     {
+      "username": "rk8",
+      "games": 35,
+      "wins": 21,
+      "draws": 4,
+      "losses": 10,
+      "points": 23.0
+    },
+    {
       "username": "blueiq",
       "games": 38,
       "wins": 21,
@@ -130854,10 +132434,10 @@
     },
     {
       "username": "jalanopi",
-      "games": 39,
+      "games": 40,
       "wins": 21,
       "draws": 3,
-      "losses": 15,
+      "losses": 16,
       "points": 22.5
     },
     {
@@ -130893,12 +132473,12 @@
       "points": 21.5
     },
     {
-      "username": "rk8",
-      "games": 33,
-      "wins": 20,
-      "draws": 3,
-      "losses": 10,
-      "points": 21.5
+      "username": "mpbmusic",
+      "games": 34,
+      "wins": 21,
+      "draws": 0,
+      "losses": 13,
+      "points": 21.0
     },
     {
       "username": "sakura_4",
@@ -130925,14 +132505,6 @@
       "points": 20.5
     },
     {
-      "username": "liyurt",
-      "games": 37,
-      "wins": 20,
-      "draws": 1,
-      "losses": 16,
-      "points": 20.5
-    },
-    {
       "username": "ceffin",
       "games": 38,
       "wins": 20,
@@ -130949,11 +132521,19 @@
       "points": 20.5
     },
     {
-      "username": "gogsy1999",
-      "games": 40,
+      "username": "liyurt",
+      "games": 38,
       "wins": 20,
       "draws": 1,
-      "losses": 19,
+      "losses": 17,
+      "points": 20.5
+    },
+    {
+      "username": "gogsy1999",
+      "games": 42,
+      "wins": 20,
+      "draws": 1,
+      "losses": 21,
       "points": 20.5
     },
     {
@@ -130994,14 +132574,6 @@
       "wins": 19,
       "draws": 2,
       "losses": 9,
-      "points": 20.0
-    },
-    {
-      "username": "mpbmusic",
-      "games": 32,
-      "wins": 20,
-      "draws": 0,
-      "losses": 12,
       "points": 20.0
     },
     {
@@ -131133,6 +132705,14 @@
       "points": 16.5
     },
     {
+      "username": "pawngrabber1204",
+      "games": 22,
+      "wins": 16,
+      "draws": 1,
+      "losses": 5,
+      "points": 16.5
+    },
+    {
       "username": "the1863",
       "games": 19,
       "wins": 15,
@@ -131221,14 +132801,6 @@
       "points": 14.5
     },
     {
-      "username": "pawngrabber1204",
-      "games": 20,
-      "wins": 14,
-      "draws": 1,
-      "losses": 5,
-      "points": 14.5
-    },
-    {
       "username": "loudomvis",
       "games": 24,
       "wins": 14,
@@ -131293,6 +132865,14 @@
       "points": 14.0
     },
     {
+      "username": "qais64r",
+      "games": 21,
+      "wins": 13,
+      "draws": 1,
+      "losses": 7,
+      "points": 13.5
+    },
+    {
       "username": "leon1956",
       "games": 22,
       "wins": 13,
@@ -131334,10 +132914,10 @@
     },
     {
       "username": "mbemmmmm",
-      "games": 26,
+      "games": 30,
       "wins": 13,
       "draws": 0,
-      "losses": 13,
+      "losses": 17,
       "points": 13.0
     },
     {
@@ -131386,6 +132966,14 @@
       "wins": 10,
       "draws": 4,
       "losses": 7,
+      "points": 12.0
+    },
+    {
+      "username": "sasaycudasay",
+      "games": 21,
+      "wins": 11,
+      "draws": 2,
+      "losses": 8,
       "points": 12.0
     },
     {
@@ -131461,20 +133049,20 @@
       "points": 11.5
     },
     {
-      "username": "qais64r",
-      "games": 19,
-      "wins": 11,
-      "draws": 1,
-      "losses": 7,
-      "points": 11.5
-    },
-    {
       "username": "idklever",
       "games": 20,
       "wins": 11,
       "draws": 1,
       "losses": 8,
       "points": 11.5
+    },
+    {
+      "username": "samansalehian",
+      "games": 14,
+      "wins": 11,
+      "draws": 0,
+      "losses": 3,
+      "points": 11.0
     },
     {
       "username": "ariefalqori13",
@@ -131501,19 +133089,19 @@
       "points": 11.0
     },
     {
-      "username": "sasaycudasay",
-      "games": 19,
-      "wins": 10,
-      "draws": 2,
-      "losses": 7,
-      "points": 11.0
-    },
-    {
       "username": "crackers0002",
       "games": 20,
       "wins": 11,
       "draws": 0,
       "losses": 9,
+      "points": 11.0
+    },
+    {
+      "username": "rounaknaphade",
+      "games": 20,
+      "wins": 10,
+      "draws": 2,
+      "losses": 8,
       "points": 11.0
     },
     {
@@ -131530,6 +133118,22 @@
       "wins": 10,
       "draws": 1,
       "losses": 3,
+      "points": 10.5
+    },
+    {
+      "username": "teck611",
+      "games": 18,
+      "wins": 10,
+      "draws": 1,
+      "losses": 7,
+      "points": 10.5
+    },
+    {
+      "username": "giampiero111",
+      "games": 20,
+      "wins": 10,
+      "draws": 1,
+      "losses": 9,
       "points": 10.5
     },
     {
@@ -131554,6 +133158,14 @@
       "wins": 10,
       "draws": 0,
       "losses": 2,
+      "points": 10.0
+    },
+    {
+      "username": "pizzasupreme",
+      "games": 14,
+      "wins": 9,
+      "draws": 2,
+      "losses": 3,
       "points": 10.0
     },
     {
@@ -131589,14 +133201,6 @@
       "points": 10.0
     },
     {
-      "username": "rounaknaphade",
-      "games": 18,
-      "wins": 9,
-      "draws": 2,
-      "losses": 7,
-      "points": 10.0
-    },
-    {
       "username": "iscanderabdullah",
       "games": 18,
       "wins": 9,
@@ -131614,10 +133218,10 @@
     },
     {
       "username": "guzoder_840",
-      "games": 20,
+      "games": 21,
       "wins": 10,
       "draws": 0,
-      "losses": 10,
+      "losses": 11,
       "points": 10.0
     },
     {
@@ -131669,23 +133273,7 @@
       "points": 9.5
     },
     {
-      "username": "teck611",
-      "games": 17,
-      "wins": 9,
-      "draws": 1,
-      "losses": 7,
-      "points": 9.5
-    },
-    {
       "username": "robin0606",
-      "games": 18,
-      "wins": 9,
-      "draws": 1,
-      "losses": 8,
-      "points": 9.5
-    },
-    {
-      "username": "giampiero111",
       "games": 18,
       "wins": 9,
       "draws": 1,
@@ -131733,6 +133321,14 @@
       "points": 9.0
     },
     {
+      "username": "tnntf",
+      "games": 13,
+      "wins": 7,
+      "draws": 4,
+      "losses": 2,
+      "points": 9.0
+    },
+    {
       "username": "alekhinekrish",
       "games": 14,
       "wins": 9,
@@ -131766,18 +133362,18 @@
     },
     {
       "username": "leeghisung",
-      "games": 15,
+      "games": 16,
       "wins": 9,
       "draws": 0,
-      "losses": 6,
+      "losses": 7,
       "points": 9.0
     },
     {
       "username": "acrach",
-      "games": 17,
+      "games": 18,
       "wins": 9,
       "draws": 0,
-      "losses": 8,
+      "losses": 9,
       "points": 9.0
     },
     {
@@ -131795,6 +133391,14 @@
       "draws": 4,
       "losses": 17,
       "points": 9.0
+    },
+    {
+      "username": "kabu_kazenene",
+      "games": 10,
+      "wins": 8,
+      "draws": 1,
+      "losses": 1,
+      "points": 8.5
     },
     {
       "username": "zeth444",
@@ -131846,10 +133450,10 @@
     },
     {
       "username": "kingonastring",
-      "games": 16,
+      "games": 17,
       "wins": 8,
       "draws": 1,
-      "losses": 7,
+      "losses": 8,
       "points": 8.5
     },
     {
@@ -131893,27 +133497,11 @@
       "points": 8.0
     },
     {
-      "username": "samansalehian",
-      "games": 11,
-      "wins": 8,
-      "draws": 0,
-      "losses": 3,
-      "points": 8.0
-    },
-    {
       "username": "84sagar",
       "games": 12,
       "wins": 8,
       "draws": 0,
       "losses": 4,
-      "points": 8.0
-    },
-    {
-      "username": "pizzasupreme",
-      "games": 12,
-      "wins": 7,
-      "draws": 2,
-      "losses": 3,
       "points": 8.0
     },
     {
@@ -131963,14 +133551,6 @@
       "draws": 0,
       "losses": 10,
       "points": 8.0
-    },
-    {
-      "username": "kabu_kazenene",
-      "games": 8,
-      "wins": 7,
-      "draws": 1,
-      "losses": 0,
-      "points": 7.5
     },
     {
       "username": "mustang68",
@@ -132069,14 +133649,6 @@
       "points": 7.0
     },
     {
-      "username": "tnntf",
-      "games": 11,
-      "wins": 5,
-      "draws": 4,
-      "losses": 2,
-      "points": 7.0
-    },
-    {
       "username": "ronweasleymygoat",
       "games": 12,
       "wins": 7,
@@ -132090,6 +133662,14 @@
       "wins": 6,
       "draws": 2,
       "losses": 5,
+      "points": 7.0
+    },
+    {
+      "username": "adevese",
+      "games": 14,
+      "wins": 7,
+      "draws": 0,
+      "losses": 7,
       "points": 7.0
     },
     {
@@ -132129,6 +133709,14 @@
       "games": 9,
       "wins": 6,
       "draws": 1,
+      "losses": 2,
+      "points": 6.5
+    },
+    {
+      "username": "leonidl2020",
+      "games": 10,
+      "wins": 5,
+      "draws": 3,
       "losses": 2,
       "points": 6.5
     },
@@ -132245,14 +133833,6 @@
       "points": 6.0
     },
     {
-      "username": "mowla",
-      "games": 8,
-      "wins": 6,
-      "draws": 0,
-      "losses": 2,
-      "points": 6.0
-    },
-    {
       "username": "datreeoffives",
       "games": 8,
       "wins": 6,
@@ -132266,6 +133846,14 @@
       "wins": 6,
       "draws": 0,
       "losses": 2,
+      "points": 6.0
+    },
+    {
+      "username": "mowla",
+      "games": 9,
+      "wins": 6,
+      "draws": 0,
+      "losses": 3,
       "points": 6.0
     },
     {
@@ -132325,6 +133913,14 @@
       "points": 6.0
     },
     {
+      "username": "moderate_force",
+      "games": 10,
+      "wins": 6,
+      "draws": 0,
+      "losses": 4,
+      "points": 6.0
+    },
+    {
       "username": "steelman420",
       "games": 11,
       "wins": 6,
@@ -132358,14 +133954,6 @@
     },
     {
       "username": "hungryforapplez",
-      "games": 13,
-      "wins": 6,
-      "draws": 0,
-      "losses": 7,
-      "points": 6.0
-    },
-    {
-      "username": "adevese",
       "games": 13,
       "wins": 6,
       "draws": 0,
@@ -132525,6 +134113,14 @@
       "points": 5.0
     },
     {
+      "username": "arnav880",
+      "games": 6,
+      "wins": 5,
+      "draws": 0,
+      "losses": 1,
+      "points": 5.0
+    },
+    {
       "username": "jellamone",
       "games": 6,
       "wins": 5,
@@ -132562,14 +134158,6 @@
       "wins": 5,
       "draws": 0,
       "losses": 3,
-      "points": 5.0
-    },
-    {
-      "username": "leonidl2020",
-      "games": 8,
-      "wins": 4,
-      "draws": 2,
-      "losses": 2,
       "points": 5.0
     },
     {
@@ -132613,14 +134201,6 @@
       "points": 5.0
     },
     {
-      "username": "moderate_force",
-      "games": 9,
-      "wins": 5,
-      "draws": 0,
-      "losses": 4,
-      "points": 5.0
-    },
-    {
       "username": "khatche5",
       "games": 10,
       "wins": 5,
@@ -132646,10 +134226,10 @@
     },
     {
       "username": "jaypi_fromla",
-      "games": 16,
+      "games": 18,
       "wins": 5,
       "draws": 0,
-      "losses": 11,
+      "losses": 13,
       "points": 5.0
     },
     {
@@ -133093,6 +134673,14 @@
       "points": 3.5
     },
     {
+      "username": "ralucapue",
+      "games": 9,
+      "wins": 3,
+      "draws": 1,
+      "losses": 5,
+      "points": 3.5
+    },
+    {
       "username": "hasankalla",
       "games": 14,
       "wins": 3,
@@ -133190,14 +134778,6 @@
     },
     {
       "username": "berendirith",
-      "games": 4,
-      "wins": 3,
-      "draws": 0,
-      "losses": 1,
-      "points": 3.0
-    },
-    {
-      "username": "arnav880",
       "games": 4,
       "wins": 3,
       "draws": 0,
@@ -133477,7 +135057,15 @@
       "points": 2.5
     },
     {
-      "username": "ralucapue",
+      "username": "how2blunder_gm",
+      "games": 6,
+      "wins": 2,
+      "draws": 1,
+      "losses": 3,
+      "points": 2.5
+    },
+    {
+      "username": "cssandrea",
       "games": 8,
       "wins": 2,
       "draws": 1,
@@ -134221,22 +135809,6 @@
       "points": 2.0
     },
     {
-      "username": "killerdentist",
-      "games": 6,
-      "wins": 2,
-      "draws": 0,
-      "losses": 4,
-      "points": 2.0
-    },
-    {
-      "username": "cssandrea",
-      "games": 6,
-      "wins": 2,
-      "draws": 0,
-      "losses": 4,
-      "points": 2.0
-    },
-    {
       "username": "sam2384",
       "games": 6,
       "wins": 2,
@@ -134306,6 +135878,14 @@
       "wins": 2,
       "draws": 0,
       "losses": 6,
+      "points": 2.0
+    },
+    {
+      "username": "killerdentist",
+      "games": 9,
+      "wins": 2,
+      "draws": 0,
+      "losses": 7,
       "points": 2.0
     },
     {
@@ -134430,14 +136010,6 @@
     },
     {
       "username": "rookedmesideways123",
-      "games": 4,
-      "wins": 1,
-      "draws": 1,
-      "losses": 2,
-      "points": 1.5
-    },
-    {
-      "username": "how2blunder_gm",
       "games": 4,
       "wins": 1,
       "draws": 1,
@@ -134923,6 +136495,22 @@
       "draws": 1,
       "losses": 5,
       "points": 0.5
+    },
+    {
+      "username": "lemmydothis",
+      "games": 1,
+      "wins": 0,
+      "draws": 0,
+      "losses": 1,
+      "points": 0.0
+    },
+    {
+      "username": "zvizkeleti",
+      "games": 1,
+      "wins": 0,
+      "draws": 0,
+      "losses": 1,
+      "points": 0.0
     },
     {
       "username": "aymanren7",
@@ -135429,14 +137017,6 @@
       "points": 0.0
     },
     {
-      "username": "bursey01",
-      "games": 6,
-      "wins": 0,
-      "draws": 0,
-      "losses": 6,
-      "points": 0.0
-    },
-    {
       "username": "luis1235813",
       "games": 8,
       "wins": 0,
@@ -135446,6 +137026,14 @@
     },
     {
       "username": "reganxu",
+      "games": 8,
+      "wins": 0,
+      "draws": 0,
+      "losses": 8,
+      "points": 0.0
+    },
+    {
+      "username": "bursey01",
       "games": 8,
       "wins": 0,
       "draws": 0,

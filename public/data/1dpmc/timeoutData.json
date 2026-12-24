@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T03:11:01Z",
+  "generatedAt": "2026-12-24T03:04:26Z",
   "riskThresholdPercent": 15.0,
   "riskConfig": {
     "highTimeoutPct": 50.0,
@@ -18,7 +18,7 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1127,
+      "dailyRating": 1103,
       "rating960": 922,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -106,8 +106,8 @@
       "chess960TimeoutPercent": 15.0,
       "timeoutPercentSource": "match-standard-and-chess960",
       "memberServiceTimeoutPercent": 4.0,
-      "dailyRating": 904,
-      "rating960": 719,
+      "dailyRating": 906,
+      "rating960": 730,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
       "dailyTimeouts": {
@@ -134,7 +134,7 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1120,
+      "dailyRating": 1110,
       "rating960": 765,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -162,7 +162,7 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1852,
+      "dailyRating": 1856,
       "rating960": null,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -185,9 +185,9 @@
       "riskReason": null
     },
     "antonarts": {
-      "timeoutPercent": 53.0,
+      "timeoutPercent": 57.0,
       "standardTimeoutPercent": 40.0,
-      "chess960TimeoutPercent": 53.0,
+      "chess960TimeoutPercent": 57.0,
       "timeoutPercentSource": "match-standard-and-chess960",
       "memberServiceTimeoutPercent": 40.0,
       "dailyRating": 1316,
@@ -210,7 +210,7 @@
       },
       "riskFlag": true,
       "riskLevel": "MEDIUM",
-      "riskReason": "Medium risk: timeout ratio 53%, 6 recent daily timeout(s)."
+      "riskReason": "Medium risk: timeout ratio 57%, 6 recent daily timeout(s)."
     },
     "arni2808h": {
       "timeoutPercent": 0.0,
@@ -218,8 +218,8 @@
       "chess960TimeoutPercent": 0.0,
       "timeoutPercentSource": "match-standard-and-chess960",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1416,
-      "rating960": 1150,
+      "dailyRating": 1409,
+      "rating960": 1169,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
       "dailyTimeouts": {
@@ -269,12 +269,12 @@
       "riskReason": null
     },
     "aymanren7": {
-      "timeoutPercent": 11.0,
-      "standardTimeoutPercent": 11.0,
+      "timeoutPercent": 14.0,
+      "standardTimeoutPercent": 14.0,
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
-      "memberServiceTimeoutPercent": 11.0,
-      "dailyRating": 1029,
+      "memberServiceTimeoutPercent": 13.0,
+      "dailyRating": 1027,
       "rating960": 1008,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -302,7 +302,7 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1376,
+      "dailyRating": 1374,
       "rating960": 1282,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -330,8 +330,8 @@
       "chess960TimeoutPercent": 0.0,
       "timeoutPercentSource": "match-standard-and-chess960",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1327,
-      "rating960": 1196,
+      "dailyRating": 1333,
+      "rating960": 1191,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
       "dailyTimeouts": {
@@ -386,8 +386,8 @@
       "chess960TimeoutPercent": 0.0,
       "timeoutPercentSource": "match-standard-and-chess960",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1780,
-      "rating960": 1752,
+      "dailyRating": 1783,
+      "rating960": 1745,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
       "dailyTimeouts": {
@@ -442,7 +442,7 @@
       "chess960TimeoutPercent": 0.0,
       "timeoutPercentSource": "match-standard-and-chess960",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1408,
+      "dailyRating": 1365,
       "rating960": 1108,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -470,7 +470,7 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1422,
+      "dailyRating": 1424,
       "rating960": 1441,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -526,8 +526,36 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1623,
+      "dailyRating": 1637,
       "rating960": 1633,
+      "totalLeagueTimeouts90Days": 0,
+      "subLeagueTimeouts": {},
+      "dailyTimeouts": {
+        "1day": {
+          "count": 0,
+          "lastTimeoutDate": null
+        },
+        "2day": {
+          "count": 0,
+          "lastTimeoutDate": null
+        },
+        "3day": {
+          "count": 0,
+          "lastTimeoutDate": null
+        }
+      },
+      "riskFlag": false,
+      "riskLevel": null,
+      "riskReason": null
+    },
+    "chesswarrior48": {
+      "timeoutPercent": 5.0,
+      "standardTimeoutPercent": 5.0,
+      "chess960TimeoutPercent": null,
+      "timeoutPercentSource": "match-standard",
+      "memberServiceTimeoutPercent": 5.0,
+      "dailyRating": 1313,
+      "rating960": 1025,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
       "dailyTimeouts": {
@@ -582,8 +610,36 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1071,
+      "dailyRating": 1065,
       "rating960": 661,
+      "totalLeagueTimeouts90Days": 0,
+      "subLeagueTimeouts": {},
+      "dailyTimeouts": {
+        "1day": {
+          "count": 0,
+          "lastTimeoutDate": null
+        },
+        "2day": {
+          "count": 0,
+          "lastTimeoutDate": null
+        },
+        "3day": {
+          "count": 0,
+          "lastTimeoutDate": null
+        }
+      },
+      "riskFlag": false,
+      "riskLevel": null,
+      "riskReason": null
+    },
+    "cundi73": {
+      "timeoutPercent": 15.0,
+      "standardTimeoutPercent": 15.0,
+      "chess960TimeoutPercent": null,
+      "timeoutPercentSource": "match-standard",
+      "memberServiceTimeoutPercent": 15.0,
+      "dailyRating": 1333,
+      "rating960": null,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
       "dailyTimeouts": {
@@ -610,7 +666,7 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1214,
+      "dailyRating": 1212,
       "rating960": 1273,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -750,7 +806,7 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1186,
+      "dailyRating": 1163,
       "rating960": 919,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -778,7 +834,7 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1565,
+      "dailyRating": 1559,
       "rating960": 1441,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -806,8 +862,8 @@
       "chess960TimeoutPercent": 0.0,
       "timeoutPercentSource": "match-standard-and-chess960",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1319,
-      "rating960": 879,
+      "dailyRating": 1316,
+      "rating960": 907,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
       "dailyTimeouts": {
@@ -863,7 +919,7 @@
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 0.0,
       "dailyRating": 1642,
-      "rating960": 1330,
+      "rating960": 1335,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
       "dailyTimeouts": {
@@ -890,7 +946,7 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1198,
+      "dailyRating": 1207,
       "rating960": 1184,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -974,8 +1030,8 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1422,
-      "rating960": 1075,
+      "dailyRating": 1428,
+      "rating960": 1045,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
       "dailyTimeouts": {
@@ -1002,8 +1058,8 @@
       "chess960TimeoutPercent": 0.0,
       "timeoutPercentSource": "match-standard-and-chess960",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1415,
-      "rating960": 1434,
+      "dailyRating": 1409,
+      "rating960": 1438,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
       "dailyTimeouts": {
@@ -1030,7 +1086,7 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1032,
+      "dailyRating": 1033,
       "rating960": null,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -1058,7 +1114,7 @@
       "chess960TimeoutPercent": 0.0,
       "timeoutPercentSource": "match-chess960+member-service-fallback",
       "memberServiceTimeoutPercent": 4.0,
-      "dailyRating": 1534,
+      "dailyRating": 1530,
       "rating960": 1399,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -1087,7 +1143,7 @@
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 1.0,
       "dailyRating": 1328,
-      "rating960": 1293,
+      "rating960": 1294,
       "totalLeagueTimeouts90Days": 1,
       "subLeagueTimeouts": {
         "TCMAC": {
@@ -1146,7 +1202,7 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1171,
+      "dailyRating": 1184,
       "rating960": 997,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -1202,7 +1258,7 @@
       "chess960TimeoutPercent": 0.0,
       "timeoutPercentSource": "match-standard-and-chess960",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1541,
+      "dailyRating": 1537,
       "rating960": 1569,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -1230,7 +1286,7 @@
       "chess960TimeoutPercent": 0.0,
       "timeoutPercentSource": "match-chess960+member-service-fallback",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1555,
+      "dailyRating": 1557,
       "rating960": 1487,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -1365,12 +1421,12 @@
       "riskReason": null
     },
     "kriloku": {
-      "timeoutPercent": 6.0,
-      "standardTimeoutPercent": 6.0,
+      "timeoutPercent": 7.0,
+      "standardTimeoutPercent": 7.0,
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
-      "memberServiceTimeoutPercent": 6.0,
-      "dailyRating": 1713,
+      "memberServiceTimeoutPercent": 7.0,
+      "dailyRating": 1719,
       "rating960": null,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -1393,36 +1449,52 @@
       "riskReason": null
     },
     "kyljys": {
-      "timeoutPercent": 0.0,
-      "standardTimeoutPercent": 0.0,
-      "chess960TimeoutPercent": 0.0,
+      "timeoutPercent": 17.0,
+      "standardTimeoutPercent": 15.0,
+      "chess960TimeoutPercent": 17.0,
       "timeoutPercentSource": "match-standard-and-chess960",
-      "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1628,
-      "rating960": 1522,
-      "totalLeagueTimeouts90Days": 0,
+      "memberServiceTimeoutPercent": 14.0,
+      "dailyRating": 1318,
+      "rating960": 1370,
+      "totalLeagueTimeouts90Days": 24,
       "subLeagueTimeouts": {
+        "1WL": {
+          "2026 U1800 20 Finals": 1,
+          "2027 U1800 20+": 2,
+          "2027 U1800 20+ G2": 2,
+          "Chess960 2026 Classic Open A": 2
+        },
+        "PCL": {
+          "Fire and Ashes S2 GA": 7
+        },
         "TCMAC": {
-          "GLADIATOR": 1
+          "Arena S4": 2,
+          "BATTLE of the LEGIONS MASTER": 2,
+          "Chess960 Colosseum S4": 2,
+          "GLADIATOR": 1,
+          "PANTHEON 40+ S1": 1
+        },
+        "TMCL": {
+          "U1800 2026": 3
         }
       },
       "dailyTimeouts": {
         "1day": {
-          "count": 0,
-          "lastTimeoutDate": null
+          "count": 21,
+          "lastTimeoutDate": "2026-12-23"
         },
         "2day": {
           "count": 0,
           "lastTimeoutDate": null
         },
         "3day": {
-          "count": 0,
-          "lastTimeoutDate": null
+          "count": 68,
+          "lastTimeoutDate": "2026-12-24"
         }
       },
-      "riskFlag": false,
-      "riskLevel": null,
-      "riskReason": null
+      "riskFlag": true,
+      "riskLevel": "HIGH",
+      "riskReason": "High risk: 89 recent daily timeouts, 25 sub-league timeouts."
     },
     "lemmydothis": {
       "timeoutPercent": 0.0,
@@ -1430,7 +1502,7 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1109,
+      "dailyRating": 1119,
       "rating960": 656,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -1458,7 +1530,7 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1502,
+      "dailyRating": 1499,
       "rating960": 1479,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -1486,7 +1558,7 @@
       "chess960TimeoutPercent": 2.0,
       "timeoutPercentSource": "match-standard-and-chess960",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1806,
+      "dailyRating": 1820,
       "rating960": 1718,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {
@@ -1602,7 +1674,7 @@
       "chess960TimeoutPercent": 0.0,
       "timeoutPercentSource": "match-standard-and-chess960",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 863,
+      "dailyRating": 874,
       "rating960": 685,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -1658,8 +1730,8 @@
       "chess960TimeoutPercent": 0.0,
       "timeoutPercentSource": "match-standard-and-chess960",
       "memberServiceTimeoutPercent": 1.0,
-      "dailyRating": 1639,
-      "rating960": 1550,
+      "dailyRating": 1630,
+      "rating960": 1533,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
       "dailyTimeouts": {
@@ -1686,7 +1758,7 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1181,
+      "dailyRating": 1184,
       "rating960": 699,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -1714,7 +1786,7 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1348,
+      "dailyRating": 1340,
       "rating960": 1079,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -1743,7 +1815,7 @@
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 6.0,
       "dailyRating": 1522,
-      "rating960": 1378,
+      "rating960": 1381,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
       "dailyTimeouts": {
@@ -1769,9 +1841,9 @@
       "standardTimeoutPercent": 0.0,
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
-      "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1457,
-      "rating960": 1261,
+      "memberServiceTimeoutPercent": null,
+      "dailyRating": null,
+      "rating960": null,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
       "dailyTimeouts": {
@@ -1826,7 +1898,7 @@
       "chess960TimeoutPercent": 0.0,
       "timeoutPercentSource": "match-standard-and-chess960",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1490,
+      "dailyRating": 1486,
       "rating960": 1275,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -1854,7 +1926,7 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 9.0,
-      "dailyRating": 1260,
+      "dailyRating": 1266,
       "rating960": 1027,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {
@@ -1886,7 +1958,7 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1534,
+      "dailyRating": 1553,
       "rating960": null,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -1914,7 +1986,7 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1193,
+      "dailyRating": 1200,
       "rating960": 791,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -1942,7 +2014,7 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1114,
+      "dailyRating": 1128,
       "rating960": 906,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -1970,7 +2042,7 @@
       "chess960TimeoutPercent": 0.0,
       "timeoutPercentSource": "match-standard-and-chess960",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1605,
+      "dailyRating": 1604,
       "rating960": 1344,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -2026,7 +2098,7 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 945,
+      "dailyRating": 942,
       "rating960": 750,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -2054,7 +2126,7 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1421,
+      "dailyRating": 1422,
       "rating960": 1167,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -2138,7 +2210,7 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1256,
+      "dailyRating": 1259,
       "rating960": 870,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -2166,7 +2238,7 @@
       "chess960TimeoutPercent": 0.0,
       "timeoutPercentSource": "match-standard-and-chess960",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1551,
+      "dailyRating": 1546,
       "rating960": 1571,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {
@@ -2198,7 +2270,7 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1307,
+      "dailyRating": 1284,
       "rating960": 1337,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -2226,7 +2298,7 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1444,
+      "dailyRating": 1449,
       "rating960": null,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -2282,7 +2354,7 @@
       "chess960TimeoutPercent": 0.0,
       "timeoutPercentSource": "match-standard-and-chess960",
       "memberServiceTimeoutPercent": 1.0,
-      "dailyRating": 1256,
+      "dailyRating": 1271,
       "rating960": 1033,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -2310,7 +2382,7 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1552,
+      "dailyRating": 1544,
       "rating960": 742,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -2338,7 +2410,7 @@
       "chess960TimeoutPercent": 0.0,
       "timeoutPercentSource": "match-standard-and-chess960",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1360,
+      "dailyRating": 1354,
       "rating960": 1223,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -2422,7 +2494,7 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1226,
+      "dailyRating": 1231,
       "rating960": 951,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -2460,8 +2532,8 @@
           "lastTimeoutDate": "2026-12-22"
         },
         "2day": {
-          "count": 2,
-          "lastTimeoutDate": "2026-12-13"
+          "count": 4,
+          "lastTimeoutDate": "2026-12-23"
         },
         "3day": {
           "count": 0,
@@ -2469,8 +2541,8 @@
         }
       },
       "riskFlag": true,
-      "riskLevel": "MEDIUM",
-      "riskReason": "Medium risk: timeout ratio 95%, 8 recent daily timeout(s)."
+      "riskLevel": "HIGH",
+      "riskReason": "High risk: timeout ratio 95%, 10 recent daily timeouts."
     },
     "sasaycudasay": {
       "timeoutPercent": 13.0,
@@ -2478,7 +2550,7 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 13.0,
-      "dailyRating": 942,
+      "dailyRating": 974,
       "rating960": 632,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -2506,7 +2578,7 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 918,
+      "dailyRating": 920,
       "rating960": 708,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -2529,19 +2601,19 @@
       "riskReason": null
     },
     "seikoq": {
-      "timeoutPercent": 20.0,
-      "standardTimeoutPercent": 20.0,
+      "timeoutPercent": 23.0,
+      "standardTimeoutPercent": 23.0,
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 20.0,
       "dailyRating": 1520,
-      "rating960": 1026,
+      "rating960": 1103,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
       "dailyTimeouts": {
         "1day": {
-          "count": 2,
-          "lastTimeoutDate": "2026-11-29"
+          "count": 1,
+          "lastTimeoutDate": "2026-12-24"
         },
         "2day": {
           "count": 0,
@@ -2554,7 +2626,7 @@
       },
       "riskFlag": true,
       "riskLevel": "LOW",
-      "riskReason": "Low risk: timeout ratio 20%, no recent sub-league timeouts, only 2 recent daily timeout(s)."
+      "riskReason": "Low risk: timeout ratio 23%, no recent sub-league timeouts, only 1 recent daily timeout(s)."
     },
     "semoyazic": {
       "timeoutPercent": 0.0,
@@ -2562,7 +2634,7 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1099,
+      "dailyRating": 1124,
       "rating960": 908,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -2618,8 +2690,8 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 851,
-      "rating960": 665,
+      "dailyRating": 857,
+      "rating960": 642,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
       "dailyTimeouts": {
@@ -2702,7 +2774,7 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1229,
+      "dailyRating": 1230,
       "rating960": 1183,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -2730,7 +2802,7 @@
       "chess960TimeoutPercent": 0.0,
       "timeoutPercentSource": "match-chess960+member-service-fallback",
       "memberServiceTimeoutPercent": 0.0,
-      "dailyRating": 1181,
+      "dailyRating": 1160,
       "rating960": 1094,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -2786,7 +2858,7 @@
       "chess960TimeoutPercent": 0.0,
       "timeoutPercentSource": "match-standard-and-chess960",
       "memberServiceTimeoutPercent": 13.0,
-      "dailyRating": 989,
+      "dailyRating": 1000,
       "rating960": 238,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
@@ -2815,7 +2887,7 @@
       "timeoutPercentSource": "match-chess960+member-service-fallback",
       "memberServiceTimeoutPercent": 0.0,
       "dailyRating": 1716,
-      "rating960": 1634,
+      "rating960": 1642,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
       "dailyTimeouts": {
@@ -2842,8 +2914,8 @@
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 3.0,
-      "dailyRating": 1367,
-      "rating960": 1301,
+      "dailyRating": 1377,
+      "rating960": 1282,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {
         "1WL": {

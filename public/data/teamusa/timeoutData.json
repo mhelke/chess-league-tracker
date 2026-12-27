@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T02:50:41Z",
+  "generatedAt": "2026-12-27T02:22:51Z",
   "riskThresholdPercent": 25.0,
   "riskConfig": {
     "highTimeoutPct": 50.0,
@@ -237,8 +237,8 @@
       "riskReason": null
     },
     "akaufmannyc": {
-      "timeoutPercent": 6.0,
-      "standardTimeoutPercent": 6.0,
+      "timeoutPercent": 5.0,
+      "standardTimeoutPercent": 5.0,
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 6.0,
@@ -556,6 +556,34 @@
       "memberServiceTimeoutPercent": 0.0,
       "dailyRating": 1166,
       "rating960": 982,
+      "totalLeagueTimeouts90Days": 0,
+      "subLeagueTimeouts": {},
+      "dailyTimeouts": {
+        "1day": {
+          "count": 0,
+          "lastTimeoutDate": null
+        },
+        "2day": {
+          "count": 0,
+          "lastTimeoutDate": null
+        },
+        "3day": {
+          "count": 0,
+          "lastTimeoutDate": null
+        }
+      },
+      "riskFlag": false,
+      "riskLevel": null,
+      "riskReason": null
+    },
+    "armchess83": {
+      "timeoutPercent": 0.0,
+      "standardTimeoutPercent": 0.0,
+      "chess960TimeoutPercent": null,
+      "timeoutPercentSource": "match-standard",
+      "memberServiceTimeoutPercent": null,
+      "dailyRating": null,
+      "rating960": null,
       "totalLeagueTimeouts90Days": 0,
       "subLeagueTimeouts": {},
       "dailyTimeouts": {
@@ -1220,6 +1248,34 @@
       "riskLevel": null,
       "riskReason": null
     },
+    "carinoandy12": {
+      "timeoutPercent": 0.0,
+      "standardTimeoutPercent": 0.0,
+      "chess960TimeoutPercent": null,
+      "timeoutPercentSource": "match-standard",
+      "memberServiceTimeoutPercent": 0.0,
+      "dailyRating": 1255,
+      "rating960": 1051,
+      "totalLeagueTimeouts90Days": 0,
+      "subLeagueTimeouts": {},
+      "dailyTimeouts": {
+        "1day": {
+          "count": 0,
+          "lastTimeoutDate": null
+        },
+        "2day": {
+          "count": 0,
+          "lastTimeoutDate": null
+        },
+        "3day": {
+          "count": 0,
+          "lastTimeoutDate": null
+        }
+      },
+      "riskFlag": false,
+      "riskLevel": null,
+      "riskReason": null
+    },
     "carlgway": {
       "timeoutPercent": 1.0,
       "standardTimeoutPercent": 1.0,
@@ -1249,8 +1305,8 @@
       "riskReason": null
     },
     "catboygooner": {
-      "timeoutPercent": 28.0,
-      "standardTimeoutPercent": 28.0,
+      "timeoutPercent": 0.0,
+      "standardTimeoutPercent": 0.0,
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 40.0,
@@ -1272,9 +1328,9 @@
           "lastTimeoutDate": null
         }
       },
-      "riskFlag": true,
-      "riskLevel": "LOW",
-      "riskReason": "Low risk: timeout ratio 28%, no recent sub-league timeouts, only 0 recent daily timeout(s)."
+      "riskFlag": false,
+      "riskLevel": null,
+      "riskReason": null
     },
     "cfunkhouser1973": {
       "timeoutPercent": 0.0,
@@ -2117,8 +2173,8 @@
       "riskReason": null
     },
     "dabowwow": {
-      "timeoutPercent": 1.0,
-      "standardTimeoutPercent": 1.0,
+      "timeoutPercent": 0.0,
+      "standardTimeoutPercent": 0.0,
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 1.0,
@@ -2940,12 +2996,8 @@
       "memberServiceTimeoutPercent": 19.0,
       "dailyRating": 1139,
       "rating960": 1027,
-      "totalLeagueTimeouts90Days": 2,
-      "subLeagueTimeouts": {
-        "WCGC": {
-          "U21 2026-27": 2
-        }
-      },
+      "totalLeagueTimeouts90Days": 0,
+      "subLeagueTimeouts": {},
       "dailyTimeouts": {
         "1day": {
           "count": 0,
@@ -5101,6 +5153,34 @@
       "riskLevel": null,
       "riskReason": null
     },
+    "landon1981": {
+      "timeoutPercent": 50.0,
+      "standardTimeoutPercent": 50.0,
+      "chess960TimeoutPercent": null,
+      "timeoutPercentSource": "match-standard",
+      "memberServiceTimeoutPercent": 52.0,
+      "dailyRating": 783,
+      "rating960": 649,
+      "totalLeagueTimeouts90Days": 0,
+      "subLeagueTimeouts": {},
+      "dailyTimeouts": {
+        "1day": {
+          "count": 1,
+          "lastTimeoutDate": "2026-12-13"
+        },
+        "2day": {
+          "count": 0,
+          "lastTimeoutDate": null
+        },
+        "3day": {
+          "count": 2,
+          "lastTimeoutDate": "2026-12-11"
+        }
+      },
+      "riskFlag": true,
+      "riskLevel": "MEDIUM",
+      "riskReason": "Medium risk: timeout ratio 50%, 3 recent daily timeout(s)."
+    },
     "larry_ziegenbein": {
       "timeoutPercent": 0.0,
       "standardTimeoutPercent": 0.0,
@@ -5298,8 +5378,8 @@
       "riskReason": null
     },
     "lyallchess": {
-      "timeoutPercent": 19.0,
-      "standardTimeoutPercent": 19.0,
+      "timeoutPercent": 20.0,
+      "standardTimeoutPercent": 20.0,
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 16.0,
@@ -5494,8 +5574,8 @@
       "riskReason": null
     },
     "matein1_24": {
-      "timeoutPercent": 10.0,
-      "standardTimeoutPercent": 10.0,
+      "timeoutPercent": 11.0,
+      "standardTimeoutPercent": 11.0,
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 9.0,
@@ -5718,8 +5798,8 @@
       "riskReason": null
     },
     "midwestj": {
-      "timeoutPercent": 33.0,
-      "standardTimeoutPercent": 33.0,
+      "timeoutPercent": 42.0,
+      "standardTimeoutPercent": 42.0,
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 37.0,
@@ -5743,7 +5823,35 @@
       },
       "riskFlag": true,
       "riskLevel": "MEDIUM",
-      "riskReason": "Medium risk: timeout ratio 33%, 2 recent daily timeout(s)."
+      "riskReason": "Medium risk: timeout ratio 42%, 2 recent daily timeout(s)."
+    },
+    "mikewatson52": {
+      "timeoutPercent": 0.0,
+      "standardTimeoutPercent": 0.0,
+      "chess960TimeoutPercent": null,
+      "timeoutPercentSource": "match-standard",
+      "memberServiceTimeoutPercent": 9.0,
+      "dailyRating": 1374,
+      "rating960": null,
+      "totalLeagueTimeouts90Days": 0,
+      "subLeagueTimeouts": {},
+      "dailyTimeouts": {
+        "1day": {
+          "count": 0,
+          "lastTimeoutDate": null
+        },
+        "2day": {
+          "count": 0,
+          "lastTimeoutDate": null
+        },
+        "3day": {
+          "count": 0,
+          "lastTimeoutDate": null
+        }
+      },
+      "riskFlag": false,
+      "riskLevel": null,
+      "riskReason": null
     },
     "minoritypawnattack": {
       "timeoutPercent": 0.0,
@@ -5914,8 +6022,8 @@
       "riskReason": null
     },
     "mulligan42020": {
-      "timeoutPercent": 44.0,
-      "standardTimeoutPercent": 44.0,
+      "timeoutPercent": 42.0,
+      "standardTimeoutPercent": 42.0,
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 42.0,
@@ -5939,7 +6047,7 @@
       },
       "riskFlag": true,
       "riskLevel": "MEDIUM",
-      "riskReason": "Medium risk: timeout ratio 44%, 3 recent daily timeout(s)."
+      "riskReason": "Medium risk: timeout ratio 42%, 3 recent daily timeout(s)."
     },
     "mybrainneedsoil": {
       "timeoutPercent": 0.0,
@@ -7494,15 +7602,19 @@
       "riskReason": null
     },
     "ryanharkins": {
-      "timeoutPercent": 4.0,
-      "standardTimeoutPercent": 4.0,
+      "timeoutPercent": 33.0,
+      "standardTimeoutPercent": 33.0,
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 4.0,
       "dailyRating": 1287,
       "rating960": 1308,
-      "totalLeagueTimeouts90Days": 0,
-      "subLeagueTimeouts": {},
+      "totalLeagueTimeouts90Days": 2,
+      "subLeagueTimeouts": {
+        "WCGC": {
+          "U21 2026-27": 2
+        }
+      },
       "dailyTimeouts": {
         "1day": {
           "count": 0,
@@ -7513,13 +7625,13 @@
           "lastTimeoutDate": null
         },
         "3day": {
-          "count": 0,
-          "lastTimeoutDate": null
+          "count": 21,
+          "lastTimeoutDate": "2026-12-26"
         }
       },
-      "riskFlag": false,
-      "riskLevel": null,
-      "riskReason": null
+      "riskFlag": true,
+      "riskLevel": "HIGH",
+      "riskReason": "High risk: 21 recent daily timeouts, 2 sub-league timeouts."
     },
     "saint2": {
       "timeoutPercent": 0.0,
@@ -7807,8 +7919,8 @@
       "riskReason": null
     },
     "sirreadsalot2535": {
-      "timeoutPercent": 0.0,
-      "standardTimeoutPercent": 0.0,
+      "timeoutPercent": 2.0,
+      "standardTimeoutPercent": 2.0,
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 0.0,
@@ -8563,8 +8675,8 @@
       "riskReason": null
     },
     "theblooms": {
-      "timeoutPercent": 19.0,
-      "standardTimeoutPercent": 19.0,
+      "timeoutPercent": 12.0,
+      "standardTimeoutPercent": 12.0,
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 18.0,
@@ -9430,6 +9542,34 @@
       "riskLevel": null,
       "riskReason": null
     },
+    "wrujjhhll": {
+      "timeoutPercent": 0.0,
+      "standardTimeoutPercent": 0.0,
+      "chess960TimeoutPercent": null,
+      "timeoutPercentSource": "match-standard",
+      "memberServiceTimeoutPercent": 0.0,
+      "dailyRating": 723,
+      "rating960": null,
+      "totalLeagueTimeouts90Days": 0,
+      "subLeagueTimeouts": {},
+      "dailyTimeouts": {
+        "1day": {
+          "count": 0,
+          "lastTimeoutDate": null
+        },
+        "2day": {
+          "count": 0,
+          "lastTimeoutDate": null
+        },
+        "3day": {
+          "count": 0,
+          "lastTimeoutDate": null
+        }
+      },
+      "riskFlag": false,
+      "riskLevel": null,
+      "riskReason": null
+    },
     "wstcst": {
       "timeoutPercent": 0.0,
       "standardTimeoutPercent": 0.0,
@@ -9543,8 +9683,8 @@
       "riskReason": null
     },
     "zanymovingblaster": {
-      "timeoutPercent": 4.0,
-      "standardTimeoutPercent": 4.0,
+      "timeoutPercent": 8.0,
+      "standardTimeoutPercent": 8.0,
       "chess960TimeoutPercent": null,
       "timeoutPercentSource": "match-standard",
       "memberServiceTimeoutPercent": 4.0,

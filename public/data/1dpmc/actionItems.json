@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "siteKey": "1dpmc",
-  "generatedAt": "2026-12-28T02:44:05.740Z",
+  "generatedAt": "2026-12-29T04:36:56.795Z",
   "actionItems": [
     {
       "id": "1dpmc:5007342",
@@ -16,18 +16,18 @@
       "actionItemUrl": "https://1dpmc.chessteamdata.com/action-items?matchId=5007342",
       "warnings": {
         "minNotMet": false,
-        "needPlayers": -25,
-        "playerDeficit": false,
-        "playerDeficitCount": -2,
+        "needPlayers": -28,
+        "playerDeficit": true,
+        "playerDeficitCount": 3,
         "playerDeficitThreshold": 3,
-        "surgeRecruitment": false,
-        "opponentPlayersAdded24h": 0,
-        "matchStartsInDays": 2,
-        "activeBoardCount": 33,
+        "surgeRecruitment": true,
+        "opponentPlayersAdded24h": 8,
+        "matchStartsInDays": 1,
+        "activeBoardCount": 38,
         "ratingDisadvantage": true,
-        "avgDiff": -40,
-        "mismatchedBoardCount": 14,
-        "mismatchedBoards": "14, 16-17, 19-20, 25-33",
+        "avgDiff": -89,
+        "mismatchedBoardCount": 24,
+        "mismatchedBoards": "15-38",
         "recruitmentSuggestions": [],
         "showRecruitmentRecommendations": true,
         "hasTrappedHighRiskTimeout": false,
@@ -35,10 +35,12 @@
         "playersWithHighTimeout": 0,
         "hasTimeoutWarning": false,
         "status": {
-          "level": "advisory",
-          "label": "ADVISORY: Match Monitoring",
+          "level": "urgent",
+          "label": "URGENT: Action Required",
           "reasons": [
-            "14 boards need monitoring"
+            "Player-count and rating deficit",
+            "More than half of boards mismatched",
+            "Surge compounds a roster or rating deficit"
           ]
         }
       }
@@ -56,18 +58,18 @@
       "actionItemUrl": "https://1dpmc.chessteamdata.com/action-items?matchId=5014612",
       "warnings": {
         "minNotMet": false,
-        "needPlayers": -6,
-        "playerDeficit": true,
-        "playerDeficitCount": 4,
+        "needPlayers": -7,
+        "playerDeficit": false,
+        "playerDeficitCount": 2,
         "playerDeficitThreshold": 3,
         "surgeRecruitment": false,
-        "opponentPlayersAdded24h": 0,
-        "matchStartsInDays": 5,
-        "activeBoardCount": 11,
+        "opponentPlayersAdded24h": -1,
+        "matchStartsInDays": 4,
+        "activeBoardCount": 12,
         "ratingDisadvantage": true,
-        "avgDiff": -81,
-        "mismatchedBoardCount": 7,
-        "mismatchedBoards": "1-6, 8",
+        "avgDiff": 25,
+        "mismatchedBoardCount": 4,
+        "mismatchedBoards": "1-4",
         "recruitmentSuggestions": [],
         "showRecruitmentRecommendations": true,
         "hasTrappedHighRiskTimeout": false,
@@ -78,8 +80,7 @@
           "level": "urgent",
           "label": "URGENT: Action Required",
           "reasons": [
-            "Player-count and rating deficit",
-            "More than half of boards mismatched"
+            "Player-count and rating deficit"
           ]
         }
       }
@@ -97,18 +98,18 @@
       "actionItemUrl": "https://1dpmc.chessteamdata.com/action-items?matchId=5014754",
       "warnings": {
         "minNotMet": false,
-        "needPlayers": -7,
+        "needPlayers": -8,
         "playerDeficit": false,
-        "playerDeficitCount": -10,
+        "playerDeficitCount": -11,
         "playerDeficitThreshold": 3,
         "surgeRecruitment": false,
         "opponentPlayersAdded24h": 0,
-        "matchStartsInDays": 5,
+        "matchStartsInDays": 4,
         "activeBoardCount": 17,
         "ratingDisadvantage": true,
-        "avgDiff": -67,
-        "mismatchedBoardCount": 13,
-        "mismatchedBoards": "2-14",
+        "avgDiff": -31,
+        "mismatchedBoardCount": 7,
+        "mismatchedBoards": "6-12",
         "recruitmentSuggestions": [],
         "showRecruitmentRecommendations": true,
         "hasTrappedHighRiskTimeout": false,
@@ -116,10 +117,10 @@
         "playersWithHighTimeout": 0,
         "hasTimeoutWarning": false,
         "status": {
-          "level": "urgent",
-          "label": "URGENT: Action Required",
+          "level": "advisory",
+          "label": "ADVISORY: Match Monitoring",
           "reasons": [
-            "More than half of boards mismatched"
+            "7 boards need monitoring"
           ]
         }
       }
@@ -138,15 +139,15 @@
       "warnings": {
         "minNotMet": true,
         "needPlayers": 1,
-        "playerDeficit": false,
-        "playerDeficitCount": 2,
+        "playerDeficit": true,
+        "playerDeficitCount": 3,
         "playerDeficitThreshold": 3,
         "surgeRecruitment": false,
-        "opponentPlayersAdded24h": 2,
-        "matchStartsInDays": 7,
+        "opponentPlayersAdded24h": 1,
+        "matchStartsInDays": 6,
         "activeBoardCount": 3,
         "ratingDisadvantage": true,
-        "avgDiff": -61,
+        "avgDiff": -59,
         "mismatchedBoardCount": 2,
         "mismatchedBoards": "2-3",
         "recruitmentSuggestions": [],
@@ -181,16 +182,16 @@
         "minNotMet": false,
         "needPlayers": -32,
         "playerDeficit": true,
-        "playerDeficitCount": 6,
+        "playerDeficitCount": 8,
         "playerDeficitThreshold": 3,
         "surgeRecruitment": false,
-        "opponentPlayersAdded24h": 4,
-        "matchStartsInDays": 12,
+        "opponentPlayersAdded24h": 2,
+        "matchStartsInDays": 11,
         "activeBoardCount": 37,
         "ratingDisadvantage": true,
-        "avgDiff": 58,
-        "mismatchedBoardCount": 1,
-        "mismatchedBoards": "3",
+        "avgDiff": 28,
+        "mismatchedBoardCount": 5,
+        "mismatchedBoards": "3-5, 36-37",
         "recruitmentSuggestions": [],
         "showRecruitmentRecommendations": true,
         "hasTrappedHighRiskTimeout": false,
@@ -225,10 +226,10 @@
         "playerDeficitThreshold": 3,
         "surgeRecruitment": false,
         "opponentPlayersAdded24h": 0,
-        "matchStartsInDays": 12,
+        "matchStartsInDays": 11,
         "activeBoardCount": 11,
         "ratingDisadvantage": false,
-        "avgDiff": 94,
+        "avgDiff": 93,
         "mismatchedBoardCount": 0,
         "mismatchedBoards": "none",
         "recruitmentSuggestions": [],
@@ -260,17 +261,17 @@
       "warnings": {
         "minNotMet": true,
         "needPlayers": 20,
-        "playerDeficit": true,
-        "playerDeficitCount": 3,
+        "playerDeficit": false,
+        "playerDeficitCount": 2,
         "playerDeficitThreshold": 3,
         "surgeRecruitment": false,
-        "opponentPlayersAdded24h": 2,
-        "matchStartsInDays": 12,
+        "opponentPlayersAdded24h": -1,
+        "matchStartsInDays": 11,
         "activeBoardCount": 20,
         "ratingDisadvantage": true,
-        "avgDiff": -36,
-        "mismatchedBoardCount": 6,
-        "mismatchedBoards": "1-2, 17-20",
+        "avgDiff": -1,
+        "mismatchedBoardCount": 5,
+        "mismatchedBoards": "1, 17-20",
         "recruitmentSuggestions": [],
         "showRecruitmentRecommendations": true,
         "hasTrappedHighRiskTimeout": false,
@@ -283,6 +284,88 @@
           "reasons": [
             "Minimum roster unmet",
             "Player-count and rating deficit"
+          ]
+        }
+      }
+    },
+    {
+      "id": "1dpmc:5018526",
+      "siteKey": "1dpmc",
+      "matchId": "5018526",
+      "matchName": "PCL Fire and Ashes S2 GA R6 Classic Promote to King vs 1 day per move club",
+      "leagueName": "PCL",
+      "subLeagueName": "Fire and Ashes S2 GA",
+      "startTime": 1799744400,
+      "endTime": null,
+      "matchWebUrl": "https://www.chess.com/club/matches/5018526",
+      "actionItemUrl": "https://1dpmc.chessteamdata.com/action-items?matchId=5018526",
+      "warnings": {
+        "minNotMet": false,
+        "needPlayers": -17,
+        "playerDeficit": false,
+        "playerDeficitCount": -4,
+        "playerDeficitThreshold": 3,
+        "surgeRecruitment": false,
+        "opponentPlayersAdded24h": 23,
+        "matchStartsInDays": 15,
+        "activeBoardCount": 23,
+        "ratingDisadvantage": true,
+        "avgDiff": -49,
+        "mismatchedBoardCount": 11,
+        "mismatchedBoards": "13-23",
+        "recruitmentSuggestions": [],
+        "showRecruitmentRecommendations": true,
+        "hasTrappedHighRiskTimeout": false,
+        "hasSafeHighRiskTimeoutRemoval": false,
+        "playersWithHighTimeout": 0,
+        "hasTimeoutWarning": false,
+        "status": {
+          "level": "advisory",
+          "label": "ADVISORY: Match Monitoring",
+          "reasons": [
+            "11 boards need monitoring"
+          ]
+        }
+      }
+    },
+    {
+      "id": "1dpmc:5018798",
+      "siteKey": "1dpmc",
+      "matchId": "5018798",
+      "matchName": "PCL Fire and Ashes S2 GA R6 960 Promote to King vs 1 day per move club",
+      "leagueName": "PCL",
+      "subLeagueName": "Fire and Ashes S2 GA",
+      "startTime": 1800349200,
+      "endTime": null,
+      "matchWebUrl": "https://www.chess.com/club/matches/5018798",
+      "actionItemUrl": "https://1dpmc.chessteamdata.com/action-items?matchId=5018798",
+      "warnings": {
+        "minNotMet": true,
+        "needPlayers": 5,
+        "playerDeficit": true,
+        "playerDeficitCount": 5,
+        "playerDeficitThreshold": 3,
+        "surgeRecruitment": false,
+        "opponentPlayersAdded24h": 10,
+        "matchStartsInDays": 22,
+        "activeBoardCount": 5,
+        "ratingDisadvantage": true,
+        "avgDiff": -20,
+        "mismatchedBoardCount": 3,
+        "mismatchedBoards": "2, 4-5",
+        "recruitmentSuggestions": [],
+        "showRecruitmentRecommendations": true,
+        "hasTrappedHighRiskTimeout": false,
+        "hasSafeHighRiskTimeoutRemoval": false,
+        "playersWithHighTimeout": 0,
+        "hasTimeoutWarning": false,
+        "status": {
+          "level": "urgent",
+          "label": "URGENT: Action Required",
+          "reasons": [
+            "Minimum roster unmet",
+            "Player-count and rating deficit",
+            "More than half of boards mismatched"
           ]
         }
       }
